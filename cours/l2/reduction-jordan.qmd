@@ -1,0 +1,11 @@
+---
+title: "Réduction de Jordan"
+description: "Démonstration de la réduction de Jordan sous forme d'exercices"
+order: 2
+---
+
+Démonstration guidée du **théorème de Jordan**, sous forme d'exercices progressifs : réduction par blocs et triangularisation, sommes d'endomorphismes nilpotents et diagonalisables, réduction en blocs triangulaires, décomposition de Dunford, puis réduction des endomorphismes nilpotents et théorème de Jordan.
+
+[Télécharger le PDF](../../sujets/licence/reduction-jordan/sujet.pdf){.btn .btn-primary}
+
+<iframe src="../../sujets/licence/reduction-jordan/sujet.pdf" width="100%" height="800" style="border: 1px solid #dee2e6;" title="Réduction de Jordan"></iframe>

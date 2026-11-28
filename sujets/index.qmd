@@ -9,13 +9,14 @@ Devoirs et examens blancs en PDF, avec leurs corrigés. La difficulté est noté
 
 | Sujet | Thèmes | Durée | Difficulté | Énoncé | Corrigé |
 |---|---|---|---|---|---|
-| Analyse | Dérivation · Fonction exponentielle · Théorème des valeurs intermédiaires · Convexité | 2 h | 7/10 | [PDF](terminale/convexite/sujet.pdf) | [PDF](terminale/convexite/corrige.pdf) |
+| Analyse | Dérivation · Fonction exponentielle · Théorème des valeurs intermédiaires · Convexité | 2 h | 6/10 | [PDF](terminale/convexite/sujet.pdf) | [PDF](terminale/convexite/corrige.pdf) |
 | Géométrie dans l'espace | Repère, représentation paramétrique, plan, projeté orthogonal, paramètre, distance minimale | 2 h | 7/10 | [PDF](terminale/geometrie-espace/sujet.pdf) | [PDF](terminale/geometrie-espace/corrige.pdf) |
 
 ## Licence / Concours
 
 | Sujet | Thèmes | Durée | Difficulté | Énoncé | Corrigé |
 |---|---|---|---|---|---|
+| Réduction de Jordan | Algèbre linéaire, Matrices, Réduction de Jordan | — | 4/10 | [PDF](licence/reduction-jordan/sujet.pdf) | — |
 | Convexité | Convexité, cordes et dualité de Fenchel | 4 h | 9/10 | [PDF](concours/convexite-fenchel/sujet.pdf) | *Bientôt* |
 
 ## Échelle de difficulté {#echelle}

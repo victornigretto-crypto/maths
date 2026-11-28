@@ -1,5 +1,5 @@
 ---
-title: "Cours — Licence 2"
+title: "Cours — Licence (L2/L3)"
 listing:
   contents: "*.qmd"
   type: table

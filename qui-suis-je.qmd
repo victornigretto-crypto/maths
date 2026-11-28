@@ -1,0 +1,10 @@
+---
+title: "Qui suis-je ?"
+toc: false
+---
+
+Je suis professeur particulier de mathématiques à Paris, de la seconde à bac+3.
+
+Ingénieur en intelligence artificielle, diplômé de l'ENSEEIHT après une prépa MP, je suis passionné de mathématiques depuis le lycée. J'ai donné mes premiers cours en première, à des camarades de classe, et j'enseigne depuis maintenant 15 ans.
+
+**Contact :** [victor.nigretto@gmail.com](mailto:victor.nigretto@gmail.com)

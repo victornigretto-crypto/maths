@@ -21,11 +21,14 @@ website:
           - href: cours/terminale/index.qmd
             text: Terminale
           - href: cours/l2/index.qmd
-            text: Licence 2
+            text: Licence (L2/L3)
       - href: exercices/index.qmd
         text: Exercices
       - href: sujets/index.qmd
         text: Sujets
+    right:
+      - href: qui-suis-je.qmd
+        text: Qui suis-je ?
   page-footer:
     center: "© Victor Nigretto"
 
