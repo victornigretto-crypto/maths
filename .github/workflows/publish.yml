@@ -20,8 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Compile tous les .tex du dossier sujets/ en PDF
+      # Compile tous les .tex du dossier sujets/ en PDF (étape sautée s'il n'y en a aucun)
       - name: Compiler les sujets LaTeX
+        if: hashFiles('sujets/**/*.tex') != ''
         uses: xu-cheng/latex-action@v3
         with:
           root_file: "sujets/**/*.tex"

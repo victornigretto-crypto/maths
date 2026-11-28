@@ -1,0 +1,15 @@
+---
+title: "Géométrie dans l'espace"
+description: "Fiche de révision : vecteurs, droites, plans, produit scalaire, projeté orthogonal"
+order: 2
+---
+
+## Fiche de révision
+
+Vecteurs, droites, plans, produit scalaire, projeté orthogonal : les 18 méthodes à connaître, avec des exemples.
+
+[Télécharger la fiche de révision (PDF)](fiche-geometrie-espace.pdf){.btn .btn-primary}
+
+<iframe src="fiche-geometrie-espace.pdf" width="100%" height="800" style="border: 1px solid #dee2e6;" title="Fiche de révision — Géométrie dans l'espace"></iframe>
+
+Pour s'entraîner : la [fiche d'exercices de géométrie dans l'espace](../../exercices/index.qmd) et le [devoir de géométrie dans l'espace](../../sujets/index.qmd).

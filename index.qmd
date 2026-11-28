@@ -6,4 +6,5 @@ toc: false
 Cours et sujets d'entraînement de mathématiques, du lycée (Terminale) au supérieur (Licence).
 
 - **[Cours](cours/terminale/index.qmd)** : l'essentiel de chaque chapitre, avec définitions, théorèmes et méthodes.
-- **[Sujets](sujets/index.qmd)** : devoirs et examens blancs en PDF, avec leurs corrigés.
+- **[Exercices](exercices/index.qmd)** : fiches d'exercices en PDF, avec leurs corrigés.
+- **[Sujets](sujets/index.qmd)** : devoirs et examens blancs en PDF, avec leurs corrigés et une [échelle de difficulté](sujets/index.qmd#echelle).

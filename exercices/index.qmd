@@ -1,0 +1,12 @@
+---
+title: "Exercices"
+toc: false
+---
+
+Fiches d'exercices en PDF, avec leurs corrigés.
+
+## Terminale — Spécialité mathématiques
+
+| Fiche | Thèmes | Énoncé | Corrigé |
+|---|---|---|---|
+| Géométrie dans l'espace | Droites, plans, produit scalaire, alignement | [PDF](terminale/geometrie-espace/enonce.pdf) | [PDF](terminale/geometrie-espace/corrige.pdf) |

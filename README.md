@@ -9,8 +9,10 @@ _quarto.yml                 configuration (menu, thème, maths)
 index.qmd                   page d'accueil
 cours/terminale/*.qmd       chapitres de Terminale (Markdown + LaTeX)
 cours/l2/*.qmd              chapitres de L2
-sujets/index.qmd            tableau des sujets (liens vers les PDF)
-sujets/<niveau>/<nom>/      sujet.tex et corrige.tex
+sujets/index.qmd            tableau des sujets + échelle de difficulté
+sujets/<niveau>/<nom>/      sujet.pdf et corrige.pdf (ou .tex, compilés en ligne)
+exercices/index.qmd         tableau des fiches d'exercices
+exercices/<niveau>/<nom>/   enonce.pdf et corrige.pdf
 .github/workflows/          compilation LaTeX + génération + mise en ligne
 ```
 
@@ -30,9 +32,9 @@ Il apparaît automatiquement dans la liste des chapitres.
 
 ## Ajouter un sujet
 
-1. Créer `sujets/terminale/mon-sujet/sujet.tex` (et `corrige.tex`).
-2. Ajouter une ligne au tableau de `sujets/index.qmd`.
-3. `git push` : les PDF sont compilés et le site mis à jour en ~3 minutes.
+1. Déposer `sujets/terminale/mon-sujet/sujet.pdf` (et `corrige.pdf`), ou les sources `sujet.tex` / `corrige.tex`.
+2. Ajouter une ligne au tableau de `sujets/index.qmd`, avec sa difficulté sur 10.
+3. `git push` : les éventuels .tex sont compilés et le site mis à jour en ~3 minutes.
 
 Attention : tout ce qui est dans le dépôt est public (dépôt public = sources visibles).
 Ne pousser un corrigé que quand il peut être publié.

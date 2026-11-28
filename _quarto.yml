@@ -1,9 +1,11 @@
 project:
   type: website
   output-dir: _site
-  # Les PDF compilés (sujets et corrigés) sont copiés tels quels dans le site
+  # Les PDF (sujets, corrigés, exercices, fiches) sont copiés tels quels dans le site
   resources:
     - "sujets/**/*.pdf"
+    - "exercices/**/*.pdf"
+    - "cours/**/*.pdf"
 
 lang: fr
 
@@ -20,6 +22,8 @@ website:
             text: Terminale
           - href: cours/l2/index.qmd
             text: Licence 2
+      - href: exercices/index.qmd
+        text: Exercices
       - href: sujets/index.qmd
         text: Sujets
   page-footer:

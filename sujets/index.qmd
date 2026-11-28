@@ -1,21 +1,61 @@
 ---
 title: "Sujets"
-toc: false
+toc: true
 ---
+
+Devoirs et examens blancs en PDF, avec leurs corrigés. La difficulté est notée sur 10 selon l'[échelle de difficulté](#echelle) en bas de page.
 
 ## Terminale — Spécialité mathématiques
 
-| Sujet | Thème | Énoncé | Corrigé |
-|---|---|---|---|
-| Devoir n°1 | Dérivation, variations | [PDF](terminale/dst-derivation/sujet.pdf) | [PDF](terminale/dst-derivation/corrige.pdf) |
+| Sujet | Thèmes | Durée | Difficulté | Énoncé | Corrigé |
+|---|---|---|---|---|---|
+| Analyse | Dérivation · Fonction exponentielle · Théorème des valeurs intermédiaires · Convexité | 2 h | 7/10 | [PDF](terminale/convexite/sujet.pdf) | [PDF](terminale/convexite/corrige.pdf) |
+| Géométrie dans l'espace | Repère, représentation paramétrique, plan, projeté orthogonal, paramètre, distance minimale | 2 h | 7/10 | [PDF](terminale/geometrie-espace/sujet.pdf) | [PDF](terminale/geometrie-espace/corrige.pdf) |
 
-## Licence 2
+## Licence / Concours
 
-*Bientôt.*
+| Sujet | Thèmes | Durée | Difficulté | Énoncé | Corrigé |
+|---|---|---|---|---|---|
+| Convexité | Convexité, cordes et dualité de Fenchel | 4 h | 9/10 | [PDF](concours/convexite-fenchel/sujet.pdf) | *Bientôt* |
+
+## Échelle de difficulté {#echelle}
+
+::: {.columns}
+::: {.column width="48%"}
+**Terminale**
+
+| Note | Niveau |
+|---|---|
+| 1–2/10 | Questions de cours |
+| 3/10 | Questions classiques |
+| 4/10 | Niveau BAC |
+| 5–6/10 | Niveau BAC difficile |
+| 7/10 | Sujet difficile |
+| 8–9/10 | Préparer MPSI/MPI |
+| 10/10 | Préparer une top prépa |
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+**Licence / Concours**
+
+| Note | Niveau |
+|---|---|
+| 1–2/10 | Questions de cours |
+| 3/10 | Niveau L2 |
+| 4/10 | Niveau CCP |
+| 5–6/10 | Niveau Centrale |
+| 7–8/10 | Niveau Mines-Ponts |
+| 9/10 | Niveau X-ENS |
+| 10/10 | Niveau ENS Ulm |
+:::
+:::
 
 <!--
 Pour ajouter un sujet :
-1. créer un dossier sujets/<niveau>/<nom>/ avec sujet.tex (et corrige.tex) ;
+1. créer un dossier sujets/<niveau>/<nom>/ avec sujet.pdf et corrige.pdf
+   (ou sujet.tex / corrige.tex, compilés automatiquement à la mise en ligne) ;
 2. ajouter une ligne au tableau ci-dessus.
-Les PDF sont compilés automatiquement à la mise en ligne.
 -->
