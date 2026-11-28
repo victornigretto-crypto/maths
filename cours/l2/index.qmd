@@ -1,0 +1,11 @@
+---
+title: "Cours — Licence 2"
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "order"
+  fields: [title, description]
+  field-display-names:
+    title: Chapitre
+    description: Contenu
+---

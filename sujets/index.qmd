@@ -1,0 +1,21 @@
+---
+title: "Sujets"
+toc: false
+---
+
+## Terminale — Spécialité mathématiques
+
+| Sujet | Thème | Énoncé | Corrigé |
+|---|---|---|---|
+| Devoir n°1 | Dérivation, variations | [PDF](terminale/dst-derivation/sujet.pdf) | [PDF](terminale/dst-derivation/corrige.pdf) |
+
+## Licence 2
+
+*Bientôt.*
+
+<!--
+Pour ajouter un sujet :
+1. créer un dossier sujets/<niveau>/<nom>/ avec sujet.tex (et corrige.tex) ;
+2. ajouter une ligne au tableau ci-dessus.
+Les PDF sont compilés automatiquement à la mise en ligne.
+-->

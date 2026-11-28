@@ -1,0 +1,13 @@
+_site/
+.quarto/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+
+/.quarto/
+**/*.quarto_ipynb
+# PDF compilés par le workflow, pas versionnés
+sujets/**/*.pdf

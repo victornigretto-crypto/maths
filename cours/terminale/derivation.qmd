@@ -1,0 +1,45 @@
+---
+title: "Dérivation"
+description: "Formules de dérivation, sens de variation"
+order: 1
+---
+
+## Formules de dérivation
+
+Soient $u$ et $v$ deux fonctions dérivables sur un intervalle $I$.
+
+::: {#thm-operations}
+## Opérations
+- $(u+v)' = u' + v'$
+- $(uv)' = u'v + uv'$
+- Si $v$ ne s'annule pas sur $I$ : $\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}$
+:::
+
+::: {#thm-usuelles}
+## Fonctions usuelles composées
+- $(e^{u})' = u'e^{u}$
+- Si $u > 0$ sur $I$ : $(\sqrt{u})' = \dfrac{u'}{2\sqrt{u}}$
+- Pour $n \in \mathbb{N}^*$ : $(u^n)' = n u' u^{n-1}$
+:::
+
+## Sens de variation
+
+::: {#thm-variations}
+Soit $f$ dérivable sur un intervalle $I$.
+
+- Si $f' \geq 0$ sur $I$, alors $f$ est croissante sur $I$.
+- Si $f' \leq 0$ sur $I$, alors $f$ est décroissante sur $I$.
+:::
+
+**Méthode.** Pour étudier les variations de $f$ : calculer $f'(x)$, le factoriser, étudier son signe dans un tableau, puis en déduire le tableau de variations.
+
+::: {.callout-tip collapse="true"}
+## Exemple corrigé (cliquer pour afficher)
+Soit $f(x) = \dfrac{x^3 - 3x}{2}$ sur $\mathbb{R}$. Alors
+
+$$
+f'(x) = \frac{3x^2 - 3}{2} = \frac{3(x-1)(x+1)}{2},
+$$
+
+donc $f$ est croissante sur $]-\infty\,;-1]$, décroissante sur $[-1\,;1]$ et croissante sur $[1\,;+\infty[$.
+:::

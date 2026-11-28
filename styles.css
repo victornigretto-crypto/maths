@@ -1,0 +1,7 @@
+/* Réglages légers ; le thème "cosmo" fait l'essentiel */
+.theorem, .proposition, .definition {
+  border-left: 3px solid #2780e3;
+  padding-left: 0.8rem;
+  margin: 1rem 0;
+}
+.katex-display { overflow-x: auto; overflow-y: hidden; }

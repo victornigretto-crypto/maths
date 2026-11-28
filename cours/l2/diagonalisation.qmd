@@ -1,0 +1,37 @@
+---
+title: "Diagonalisation"
+description: "Valeurs propres, sous-espaces propres, critères de diagonalisabilité"
+order: 1
+---
+
+Dans tout le chapitre, $E$ est un $\mathbb{K}$-espace vectoriel de dimension finie $n$ et $f$ un endomorphisme de $E$.
+
+## Valeurs propres et sous-espaces propres
+
+::: {#def-vp}
+Un scalaire $\lambda \in \mathbb{K}$ est une **valeur propre** de $f$ s'il existe $x \neq 0$ tel que $f(x) = \lambda x$.
+Le **sous-espace propre** associé est
+
+$$
+F_\lambda = \ker(f - \lambda\,\mathrm{id}_E).
+$$
+:::
+
+::: {#prp-polcar}
+$\lambda$ est valeur propre de $f$ si et seulement si $\chi_f(\lambda) = \det(f - \lambda\,\mathrm{id}_E) = 0$.
+:::
+
+## Critères de diagonalisabilité
+
+::: {#thm-diag}
+Les assertions suivantes sont équivalentes :
+
+1. $f$ est diagonalisable ;
+2. $E = \bigoplus_{\lambda} F_\lambda$ ;
+3. $\chi_f$ est scindé et, pour toute valeur propre $\lambda$, $\dim F_\lambda$ est égale à la multiplicité de $\lambda$.
+:::
+
+::: {.callout-note}
+## Cas particulier
+Si $\chi_f$ admet $n$ racines distinctes dans $\mathbb{K}$, alors $f$ est diagonalisable.
+:::
