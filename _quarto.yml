@@ -18,6 +18,8 @@ website:
         text: Accueil
       - text: Cours
         menu:
+          - href: cours/premiere/index.qmd
+            text: Première
           - href: cours/terminale/index.qmd
             text: Terminale
           - href: cours/l2/index.qmd

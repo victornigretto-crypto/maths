@@ -1,0 +1,13 @@
+---
+title: "La fonction exponentielle"
+description: "Construction de l'exponentielle, définition, relation fonctionnelle, suites géométriques, signe et variations"
+order: 1
+---
+
+Approche intuitive et construction de l'exponentielle, le nombre $e$, définition et propriétés (relation fonctionnelle, suites $(e^{na})$ géométriques, signe, sens de variation, courbe), puis exercices de cours.
+
+[Télécharger le cours (PDF)](exponentielle.pdf){.btn .btn-primary}
+
+<iframe src="exponentielle.pdf" width="100%" height="800" style="border: 1px solid #dee2e6;" title="La fonction exponentielle — Première"></iframe>
+
+La suite en Terminale : [la fonction exponentielle (Terminale)](../terminale/exponentielle.qmd).

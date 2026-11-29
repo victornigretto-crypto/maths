@@ -3,7 +3,7 @@ title: "Mathématiques — cours et sujets"
 toc: false
 ---
 
-Cours et sujets d'entraînement de mathématiques, du lycée (Terminale) au supérieur (Licence).
+Cours et sujets d'entraînement de mathématiques, du lycée (Première, Terminale) au supérieur (Licence).
 
 - **[Cours](cours/terminale/index.qmd)** : l'essentiel de chaque chapitre, avec définitions, théorèmes et méthodes.
 - **[Exercices](exercices/index.qmd)** : fiches d'exercices en PDF, avec leurs corrigés.
