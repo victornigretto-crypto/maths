@@ -11,4 +11,12 @@ toc: false
 | Géométrie dans l'espace | — | [Géométrie dans l'espace](geometrie-espace.qmd) |
 :::
 
-Pour aller au-delà du programme : [Terminale – Aller plus loin](../terminale-plus/index.qmd).
+## Aller plus loin
+
+Compléments **hors programme**, pour comprendre en profondeur ce qui est admis en cours.
+
+::: {.table-cours .table-chapitres}
+| Chapitre | Cours |
+|:--|:--|
+| Fonction exponentielle | [La fonction exponentielle : aller plus loin](exponentielle-aller-plus-loin.qmd) — séries, binôme de Newton, produit de Cauchy ; preuves de $\exp(x+y)=\exp(x)\exp(y)$ et $\exp(x)=e^x$ |
+:::

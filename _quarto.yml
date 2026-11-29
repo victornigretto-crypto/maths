@@ -22,8 +22,6 @@ website:
             text: Première
           - href: cours/terminale/index.qmd
             text: Terminale
-          - href: cours/terminale-plus/index.qmd
-            text: Terminale – Aller plus loin
           - href: cours/l2/index.qmd
             text: Licence (L2/L3)
       - href: exercices/index.qmd

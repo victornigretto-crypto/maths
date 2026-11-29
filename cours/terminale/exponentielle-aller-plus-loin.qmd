@@ -2,10 +2,10 @@
 title: "La fonction exponentielle"
 subtitle: "Aller plus loin (hors programme)"
 description: "Séries, binôme de Newton, produit de Cauchy : convergence de la série exponentielle, exp(x+y) = exp(x)exp(y) et exp(x) = e^x"
-order: 1
+order: 4
 ---
 
-[Télécharger le cours en PDF](exponentielle.pdf){.btn .btn-outline-primary .btn-sm}
+[Télécharger le cours en PDF](exponentielle-aller-plus-loin.pdf){.btn .btn-outline-primary .btn-sm}
 
 ## Introduction
 
@@ -419,5 +419,5 @@ $$
 :::
 
 ::: {.text-center}
-Pour revoir le cours au programme : [la fonction exponentielle (Terminale)](../terminale/exponentielle.qmd).
+Pour revoir le cours au programme : [la fonction exponentielle (Terminale)](exponentielle.qmd).
 :::

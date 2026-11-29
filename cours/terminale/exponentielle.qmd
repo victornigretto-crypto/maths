@@ -377,5 +377,5 @@ On conclut avec la proposition 6.
 :::
 
 ::: {.text-center}
-Pour aller plus loin (hors programme) : [convergence de la série, relation fonctionnelle et exp(x) = e^x démontrées](../terminale-plus/exponentielle.qmd).
+Pour aller plus loin (hors programme) : [convergence de la série, relation fonctionnelle et exp(x) = e^x démontrées](exponentielle-aller-plus-loin.qmd).
 :::
