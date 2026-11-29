@@ -5,3 +5,63 @@
   margin: 1rem 0;
 }
 .katex-display { overflow-x: auto; overflow-y: hidden; }
+
+/* ---------- Encadrés des cours (mêmes couleurs que les PDF) ----------
+   Usage :
+   ::: {.boite .boite-prop}
+   [Proposition 1 -- Titre]{.boite-titre}
+
+   Contenu…
+   :::
+   Variantes : .boite-def (bleu), .boite-prop (vert), .boite-rem (gris),
+               .boite-question (noir, fiches méthode). */
+.boite {
+  --boite-couleur: #1f498c;
+  border: 1px solid var(--boite-couleur);
+  background: color-mix(in srgb, var(--boite-couleur) 5%, transparent);
+  margin: 1.25rem 0;
+  padding: 0 0.9rem 0.4rem;
+  border-radius: 2px;
+}
+.boite > p:first-child { margin: 0 -0.9rem 0.6rem; }
+.boite-titre {
+  display: block;
+  background: var(--boite-couleur);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.2rem 0.9rem;
+}
+.boite-titre .katex { color: #fff; }
+.boite-def  { --boite-couleur: #1f498c; }
+.boite-prop { --boite-couleur: #146e46; }
+.boite-rem  { --boite-couleur: #8a8a8a; }
+.boite-question { --boite-couleur: #222; border-radius: 6px; overflow: hidden; }
+
+/* Démonstrations : texte courant avec un filet discret, terminé par un carré */
+.demo {
+  border-left: 2px solid #c8c8c8;
+  padding-left: 0.9rem;
+  margin: 0.8rem 0 1.4rem;
+}
+.demo::after { content: "□"; display: block; text-align: right; }
+
+/* Résultat encadré dans le texte (équivalent de \fbox) */
+.encadre {
+  border: 1px solid currentColor;
+  padding: 0.4rem 0.8rem;
+  margin: 1rem auto;
+  width: fit-content;
+  max-width: 100%;
+}
+
+/* Figures SVG (tableaux de variations, schémas) */
+.figure-cours { text-align: center; margin: 1.25rem 0; }
+.figure-cours img { max-width: 100%; height: auto; background: #fff; }
+
+/* Tableaux de valeurs et résumés */
+.table-cours table { margin: 1rem auto; width: auto; }
+
+/* Mode sombre éventuel : on garde des fonds lisibles */
+@media (prefers-color-scheme: dark) {
+  .boite { background: color-mix(in srgb, var(--boite-couleur) 12%, transparent); }
+}

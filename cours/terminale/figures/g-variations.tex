@@ -1,0 +1,12 @@
+\documentclass[tikz,dvisvgm,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tkz-tab}
+\begin{document}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=3.5]{$x$ /0.8, $g'(x)$ /0.8, $g$ /1.4}{$-\infty$, $0$, $+\infty$}
+\tkzTabLine{, -, z, +, }
+\tkzTabVar{+/ , -/ $0$, +/ }
+\end{tikzpicture}
+\end{document}

@@ -1,13 +1,377 @@
 ---
 title: "La fonction exponentielle"
+subtitle: "Cours de Terminale"
 description: "Dérivée de e^u, inégalité e^x ≥ 1 + x, limites, croissances comparées, équations différentielles"
 order: 3
 ---
 
-Rappels de Première, dérivée de $e^u$, l'inégalité $e^x \geq 1 + x$, limites en $\pm\infty$ et en $0$, croissances comparées, équations différentielles $y' = ay$ et $y' = ay + b$, et un résumé du chapitre.
+[Télécharger le cours en PDF](exponentielle.pdf){.btn .btn-outline-primary .btn-sm}
 
-[Télécharger le cours (PDF)](exponentielle.pdf){.btn .btn-primary}
+## Rappels de Première
 
-<iframe src="exponentielle.pdf" width="100%" height="800" style="border: 1px solid #dee2e6;" title="La fonction exponentielle — Terminale"></iframe>
+Pour revoir les bases en détail : [la fonction exponentielle (Première)](../premiere/exponentielle.qmd).
 
-Pour revoir les bases : [la fonction exponentielle (Première)](../premiere/exponentielle.qmd).
+### Rappel : construction de l'exponentielle
+
+On cherche une fonction qui vaut $1$ en $0$ et qui est égale à sa dérivée :
+
+$$
+f(0)=1\qquad\text{et}\qquad f'=f
+$$
+
+On l'a construite terme par terme. On obtient une somme infinie, que l'on dérive terme à terme :
+
+$$
+\begin{array}{rcccccc}
+f(x)= 1 & +\,x & +\,\dfrac{x^2}{2} & +\,\dfrac{x^3}{3!} & +\,\cdots & +\,\dfrac{x^n}{n!} & +\,\cdots\\[14pt]
+f'(x)= \phantom{1} & 1 & +\,x & +\,\dfrac{x^2}{2} & +\,\cdots & +\,\dfrac{x^{n-1}}{(n-1)!} & +\,\cdots
+\end{array}
+$$
+
+Cette fonction est l'exponentielle.
+
+### Rappel : propriétés de l'exponentielle
+
+::: {.boite .boite-def}
+[Propriétés de l'exponentielle]{.boite-titre}
+
+$$
+\exp'=\exp\qquad\qquad\exp(0)=1\qquad\qquad\exp(x)=e^x\quad(e\approx2{,}718)
+$$
+
+$$
+e^{x+y}=e^x\,e^y\qquad\qquad e^{-x}=\frac{1}{e^x}\qquad\qquad(e^x)^n=e^{nx}
+$$
+
+$$
+e^x>0\qquad\qquad\exp\ \text{est croissante sur }\mathbb{R}
+$$
+:::
+
+## Cours de Terminale
+
+### 1. Dérivée de $e^u$
+
+::: {.boite .boite-prop}
+[Proposition 1 – Dérivée de $e^u$]{.boite-titre}
+
+Si $u$ est dérivable sur un intervalle $I$, alors $e^u$ est dérivable sur $I$ et
+
+$$
+\left(e^u\right)'=u'\,e^u
+$$
+
+En particulier :
+
+$$
+\left(e^{ax+b}\right)'=a\,e^{ax+b}
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+Ceci est une conséquence directe de la formule de dérivation d'une composée :
+
+$$
+(v\circ u)'=u'\times(v'\circ u)
+$$
+
+avec $v=\exp$ et $v'=\exp$.
+
+Notez bien que cette formule de dérivation est la plus importante. Peut-être la seule à retenir avec $(uv)'$ et $\left(\dfrac uv\right)'$.
+:::
+
+**Exemples.**
+
+- $f(x)=e^{-3x}$. On a $u(x)=-3x$ et $u'(x)=-3$, donc
+  $$
+  f'(x)=-3e^{-3x}
+  $$
+- $g(x)=e^{x^2}$. On a $u(x)=x^2$ et $u'(x)=2x$, donc
+  $$
+  g'(x)=2x\,e^{x^2}
+  $$
+
+**Primitives.** Une primitive de $u'e^u$ est $e^u$.
+
+### 2. Une inégalité fondamentale
+
+::: {.boite .boite-prop}
+[Proposition 2]{.boite-titre}
+
+Pour tout réel $x$ :
+
+$$
+e^x\geqslant1+x
+$$
+:::
+
+::: {.demo}
+*Démonstration 1 (convexité).*
+
+Cette inégalité est une conséquence directe de la convexité de l'exponentielle. En effet :
+
+$$
+\exp''=\exp>0
+$$
+
+L'exponentielle est donc convexe : sa courbe est au-dessus de ses tangentes.
+
+Sa tangente en $0$ a pour équation $y=\exp'(0)(x-0)+\exp(0)$, soit :
+
+$$
+y=1+x
+$$
+
+On conclut : pour tout réel $x$, $e^x\geqslant1+x$.
+
+*Démonstration 2 (étude de fonction).*
+
+Pour démontrer une inégalité entre fonctions, le plus simple est souvent d'étudier la fonction différence :
+
+$$
+e^x\geqslant1+x\iff e^x-1-x\geqslant0\iff g(x)\geqslant0
+$$
+
+avec
+
+$$
+g(x)=e^x-1-x
+$$
+
+$g$ est dérivable sur $\mathbb{R}$ et
+
+$$
+g'(x)=e^x-1
+$$
+
+Comme $\exp$ est croissante :
+
+$$
+g'(x)\geqslant0\iff e^x\geqslant e^0\iff x\geqslant0
+$$
+
+::: {.figure-cours}
+![](figures/g-variations.svg){width=420 fig-alt="Tableau de variations de g : g'(x) est négative avant 0 et positive après ; g décroît puis croît, avec un minimum égal à 0 en 0."}
+:::
+
+Le minimum de $g$ est
+
+$$
+g(0)=e^0-1-0=0
+$$
+
+Donc $g(x)\geqslant0$ pour tout réel $x$, c'est-à-dire $e^x\geqslant1+x$.
+:::
+
+### 3. Limites
+
+::: {.boite .boite-prop}
+[Proposition 3 – Limites en $+\infty$ et $-\infty$]{.boite-titre}
+
+$$
+\lim_{x\to+\infty}e^x=+\infty\qquad\qquad\lim_{x\to-\infty}e^x=0
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+*En $+\infty$.* Une astuce consiste à prouver la limite de l'exponentielle en $+\infty$ en utilisant l'inégalité de la proposition 2 :
+
+$$
+e^x\geqslant1+x
+$$
+
+Or
+
+$$
+\lim_{x\to+\infty}(1+x)=+\infty
+$$
+
+Par comparaison, $\displaystyle\lim_{x\to+\infty}e^x=+\infty$.
+
+*En $-\infty$.* Une astuce consiste à utiliser la limite en $+\infty$. En effet :
+
+$$
+e^x=\left(e^{-x}\right)^{-1}=\frac{1}{e^{-x}}
+$$
+
+On pose $X=-x$. Quand $x\to-\infty$, $X\to+\infty$, donc $e^X\to+\infty$ et
+
+$$
+e^x=\frac{1}{e^X}\xrightarrow[x\to-\infty]{}0
+$$
+:::
+
+La droite $y=0$ est asymptote horizontale à la courbe en $-\infty$.
+
+### 4. Croissances comparées
+
+::: {.boite .boite-prop}
+[Proposition 4 – Croissances comparées]{.boite-titre}
+
+Pour tout entier $n\geqslant1$ :
+
+$$
+\lim_{x\to+\infty}\frac{e^x}{x^n}=+\infty\qquad\qquad\lim_{x\to-\infty}x^ne^x=0
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+*Intuition.* Lorsqu'on a construit l'exponentielle, si vous vous souvenez, on l'a écrite comme une somme infinie contenant toutes les puissances de $x$ :
+
+$$
+e^x=1+x+\frac{x^2}{2}+\frac{x^3}{3!}+\cdots+\frac{x^n}{n!}+\cdots
+$$
+
+Ainsi, l'exponentielle « contient » toutes les puissances de $x$. C'est pour cela qu'elle tend plus vite vers l'infini que n'importe quelle puissance de $x$, et que $\dfrac{e^x}{x^n}$ tend toujours vers l'infini.
+
+Pour démontrer ceci correctement, on utilise une limite composée.
+
+*Étape 1 : le cas $n=1$.* On pose $h(x)=e^x-\dfrac{x^2}{2}$ sur $[0\,;+\infty[$. Alors
+
+$$
+h'(x)=e^x-x\geqslant1>0\qquad\text{(proposition 2)}
+$$
+
+Donc $h$ est croissante et $h(x)\geqslant h(0)=1>0$, c'est-à-dire $e^x\geqslant\dfrac{x^2}{2}$. Pour $x>0$ :
+
+$$
+\frac{e^x}{x}\geqslant\frac{x}{2}
+$$
+
+Par comparaison :
+
+$$
+\lim_{x\to+\infty}\frac{e^x}{x}=+\infty
+$$
+
+*Étape 2 : le cas général, par composition.* Pour $x>0$, on écrit $e^x=\left(e^{x/n}\right)^n$, donc :
+
+$$
+\frac{e^x}{x^n}=\frac{\left(e^{x/n}\right)^n}{n^n\left(\frac xn\right)^n}=\frac{1}{n^n}\left(\frac{e^X}{X}\right)^n\qquad\text{avec }X=\frac xn
+$$
+
+Quand $x\to+\infty$, $X\to+\infty$, donc d'après l'étape 1 :
+
+$$
+\frac{e^X}{X}\to+\infty
+$$
+
+Comme $t\mapsto t^n$ tend vers $+\infty$ en $+\infty$, par composition :
+
+$$
+\lim_{x\to+\infty}\frac{e^x}{x^n}=+\infty
+$$
+
+*Étape 3 : la limite en $-\infty$.* On pose $X=-x$, qui tend vers $+\infty$ :
+
+$$
+x^ne^x=(-1)^nX^ne^{-X}=\frac{(-1)^n}{\dfrac{e^X}{X^n}}
+$$
+
+Le dénominateur tend vers $+\infty$ d'après l'étape 2, donc
+
+$$
+\lim_{x\to-\infty}x^ne^x=0
+$$
+:::
+
+::: {.boite .boite-prop}
+[Proposition 5 – Limite en $0$]{.boite-titre}
+
+$$
+\lim_{x\to0}\frac{e^x-1}{x}=1
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+C'est le taux d'accroissement de $\exp$ en $0$ :
+
+$$
+\frac{e^x-1}{x}=\frac{e^x-e^0}{x-0}
+$$
+
+Il tend vers
+
+$$
+\exp'(0)=e^0=1
+$$
+:::
+
+### 5. Équations différentielles
+
+Une **équation différentielle** a pour inconnue une *fonction*. Par exemple, résoudre $y'=2y$, c'est chercher toutes les fonctions $f$ telles que $f'=2f$.
+
+::: {.boite .boite-prop}
+[Proposition 6 – Équation $y'=ay$]{.boite-titre}
+
+Les solutions sur $\mathbb{R}$ de $y'=ay$ sont les fonctions
+
+$$
+x\mapsto C\,e^{ax},\qquad C\in\mathbb{R}
+$$
+
+Avec une condition initiale, la solution est unique.
+:::
+
+::: {.demo}
+*Démonstration.*
+
+*Ce sont des solutions.* Si $f(x)=Ce^{ax}$ :
+
+$$
+f'(x)=aCe^{ax}=af(x)
+$$
+
+*Ce sont les seules.* Soit $f$ une solution. On pose $g(x)=f(x)\,e^{-ax}$ :
+
+$$
+g'(x)=\big(f'(x)-af(x)\big)e^{-ax}=0
+$$
+
+Donc $g$ est constante égale à $C$, et $f(x)=C\,e^{ax}$.
+:::
+
+::: {.boite .boite-prop}
+[Proposition 7 – Équation $y'=ay+b$]{.boite-titre}
+
+Pour $a\neq0$, les solutions sur $\mathbb{R}$ de $y'=ay+b$ sont les fonctions
+
+$$
+x\mapsto C\,e^{ax}-\frac ba,\qquad C\in\mathbb{R}
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+La constante $y_p=-\dfrac ba$ est solution. Puis :
+
+$$
+f\text{ solution}\iff f-y_p\text{ solution de }y'=ay
+$$
+
+On conclut avec la proposition 6.
+:::
+
+### Résumé
+
+::: {.table-cours}
+| | |
+|:--|:--|
+| Définition | $\exp'=\exp,\quad\exp(0)=1,\quad\exp(x)=e^x$ |
+| Calcul | $e^{x+y}=e^xe^y,\quad e^{-x}=\dfrac1{e^x},\quad(e^x)^n=e^{nx}$ |
+| Signe, variations | $e^x>0$ ; croissante ; convexe |
+| Dérivée | $(e^u)'=u'e^u$ |
+| Inégalité | $e^x\geqslant1+x$ |
+| Limites | $\displaystyle\lim_{+\infty}e^x=+\infty,\quad\lim_{-\infty}e^x=0,\quad\lim_{0}\frac{e^x-1}{x}=1$ |
+| Croissances comparées | $\displaystyle\lim_{+\infty}\frac{e^x}{x^n}=+\infty,\quad\lim_{-\infty}x^ne^x=0$ |
+| Équations différentielles | $y'=ay\Rightarrow y=Ce^{ax}$ ; $\;y'=ay+b\Rightarrow y=Ce^{ax}-\dfrac ba$ |
+:::

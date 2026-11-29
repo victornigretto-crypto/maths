@@ -1,0 +1,18 @@
+\documentclass[tikz,dvisvgm,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\newcommand{\Pc}{\mathcal{P}}
+\begin{document}
+\begin{tikzpicture}[scale=0.9]
+  \fill[gray!40] (1,-1.8)--(4.2,-1.8)--(4.2,2.2)--(1,2.2)--cycle;
+  \draw (1,-1.8)--(4.2,-1.8)--(4.2,2.2)--(1,2.2)--cycle;
+  \node at (1.35,1.9) {$\Pc'$};
+  \fill[gray!8,opacity=0.9] (-0.2,-0.4)--(4.2,-0.4)--(5.2,0.6)--(0.8,0.6)--cycle;
+  \draw (-0.2,-0.4)--(4.2,-0.4)--(5.2,0.6)--(0.8,0.6)--cycle;
+  \draw[very thick,dashed] (1,0.1)--(4.2,0.1);
+  \node at (0.4,-0.2) {$\Pc$};
+  \draw[->,thick] (3.4,0.3)--(3.4,1.9) node[right] {$\vec n$};
+  \draw[->,thick] (2.6,1.5)--(1.9,0.8) node[left] {$\vec n\,'$};
+\end{tikzpicture}
+\end{document}

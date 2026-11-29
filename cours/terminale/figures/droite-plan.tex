@@ -1,0 +1,17 @@
+\documentclass[tikz,dvisvgm,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\newcommand{\Pc}{\mathcal{P}}
+\begin{document}
+\begin{tikzpicture}[scale=0.9]
+  \fill[gray!20] (0,0)--(5,0)--(6,1.4)--(1,1.4)--cycle;
+  \draw (0,0)--(5,0)--(6,1.4)--(1,1.4)--cycle;
+  \node at (0.6,0.25) {$\Pc$};
+  \draw[->,thick] (3,0.7)--(3,2.4) node[left] {$\vec n$};
+  \fill (3,0.7) circle (1pt);
+  \draw (3,0.95)--(3.25,0.95)--(3.25,0.7);
+  \draw (7.5,0)--(10.5,3.6) node[above right] {$d$};
+  \draw[->,thick] (7.9,0.48)--(9.2,2.04) node[right] {$\vec u$};
+\end{tikzpicture}
+\end{document}

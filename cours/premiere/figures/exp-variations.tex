@@ -1,0 +1,14 @@
+﻿\documentclass[tikz,dvisvgm,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tkz-tab}
+\begin{document}
+\begin{tikzpicture}
+\tkzTabInit[lgt=3,espcl=3]{$x$ /1, $\exp'(x)=e^x$ /1, $\exp$ /1.6}{$-\infty$, $0$, $1$, $+\infty$}
+\tkzTabLine{, +, t, +, t, +, }
+\tkzTabVar{-/ $0$, R/, R/, +/ $+\infty$}
+\tkzTabIma{1}{4}{2}{$1$}
+\tkzTabIma{1}{4}{3}{$e$}
+\end{tikzpicture}
+\end{document}

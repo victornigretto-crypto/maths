@@ -1,11 +1,303 @@
 ---
-title: "Réduction de Jordan"
+title: "Réduction des endomorphismes"
+subtitle: "Réduction par blocs de Jordan"
 description: "Démonstration de la réduction de Jordan sous forme d'exercices"
 order: 2
 ---
 
-Démonstration guidée du **théorème de Jordan**, sous forme d'exercices progressifs : réduction par blocs et triangularisation, sommes d'endomorphismes nilpotents et diagonalisables, réduction en blocs triangulaires, décomposition de Dunford, puis réduction des endomorphismes nilpotents et théorème de Jordan.
+[Télécharger en PDF](reduction-jordan.pdf){.btn .btn-outline-primary .btn-sm}
 
-[Télécharger le PDF](../../sujets/licence/reduction-jordan/sujet.pdf){.btn .btn-primary}
+Ce sujet se compose de 3 parties ainsi que d'une partie préliminaire. Dans la partie préliminaire, nous démontrerons quelques résultats qui nous seront utiles pour la suite. Ce sujet se veut guidé et de difficulté modeste : l'objectif est de démontrer le résultat voulu, et non de bloquer pendant des heures. Si vous voyez des erreurs ou si vous avez des questions, n'hésitez pas à me les signaler.
 
-<iframe src="../../sujets/licence/reduction-jordan/sujet.pdf" width="100%" height="800" style="border: 1px solid #dee2e6;" title="Réduction de Jordan"></iframe>
+Dans tout ce sujet, $E$ est un espace vectoriel de dimension finie $n$.
+
+L'objectif de ce sujet est de démontrer le **Théorème de Jordan**.
+
+**Notations** – Dans l'ensemble de ce sujet, nous noterons :
+
+- $\chi_M$ : le polynôme caractéristique de la matrice $M$ ;
+- $\chi_f$ : le polynôme caractéristique de l'endomorphisme $f$ ;
+- $\pi_M$ : le polynôme minimal de la matrice $M$ ;
+- $\pi_f$ : le polynôme minimal de l'endomorphisme $f$ ;
+- $E_\lambda$ : l'espace propre associé à la valeur propre $\lambda$.
+
+::: {.boite .boite-def}
+[Définition – Bloc de Jordan]{.boite-titre}
+
+On appelle *bloc de Jordan* une matrice carrée du type :
+
+$$
+J(\lambda)=\begin{pmatrix}
+\lambda & 1 & & 0\\
+ & \ddots & \ddots & \\
+ & & \ddots & 1\\
+0 & & & \lambda
+\end{pmatrix}
+$$
+
+Pour les matrices de taille $(1,1)$ : $J(\lambda)=(\lambda)$.
+
+Soit $J(\lambda)$ un bloc de Jordan d'ordre $n$. On a :
+
+$$
+\chi_J(X)=(X-\lambda)^n,\qquad\pi_J(X)=(X-\lambda)^n,\qquad\dim E_\lambda=1.
+$$
+:::
+
+::: {.boite .boite-prop}
+[Théorème de Jordan]{.boite-titre}
+
+Soit $f$ un endomorphisme de $E$. On suppose que $\chi_f(X)$ est scindé.
+
+ⓐ Supposons d'abord que $f$ n'a qu'une seule valeur propre et que :
+
+$$
+\chi_f(X)=(X-\lambda)^n,\qquad\pi_f(X)=(X-\lambda)^\beta,\qquad\dim E_\lambda=\gamma.
+$$
+
+Il existe alors une base $\mathcal{B}$ telle que :
+
+$$
+\operatorname{Mat}_{\mathcal{B}}(f)=\begin{pmatrix}
+J_1(\lambda) & \cdots & 0\\
+\vdots & \ddots & \vdots\\
+0 & \cdots & J_\gamma(\lambda)
+\end{pmatrix}=\tilde J(\lambda)
+$$
+
+ⓑ Si $f$ admet les valeurs propres $\lambda_1,\dots,\lambda_p$ de multiplicités $\alpha_1,\dots,\alpha_p$, c'est-à-dire si
+
+$$
+\chi_f(X)=(X-\lambda_1)^{\alpha_1}\cdots(X-\lambda_p)^{\alpha_p}\qquad(\lambda_i\neq\lambda_j),
+$$
+
+alors il existe une base $\mathcal{B}$ telle que
+
+$$
+\operatorname{Mat}_{\mathcal{B}}(f)=\begin{pmatrix}
+\tilde J(\lambda_1) & \cdots & 0\\
+\vdots & \ddots & \vdots\\
+0 & \cdots & \tilde J(\lambda_p)
+\end{pmatrix}
+$$
+
+où chaque bloc $\tilde J(\lambda_i)$ est de taille $\alpha_i$, en conservant les notations du ⓐ.
+:::
+
+## Questions préliminaires
+
+### 1. Réduction par blocs et triangularisation
+
+**1.1)** Soit $F$ un sous-espace vectoriel de $E$. Montrer que si $f(F)\subset F$, alors la matrice de $f$ dans une certaine base est de la forme
+
+$$
+\operatorname{Mat}(f)=\begin{pmatrix} M_1 & *\\ 0 & M_2\end{pmatrix}.
+$$
+
+**1.2)** Soient $F_1,\dots,F_p$ des sous-espaces vectoriels de $E$ stables par $f$. En déduire que si $E=\displaystyle\bigoplus_{i=1}^p F_i$, alors dans une certaine base
+
+$$
+\operatorname{Mat}(f)=\begin{pmatrix}
+M_1 & \cdots & 0\\
+\vdots & \ddots & \vdots\\
+0 & \cdots & M_p
+\end{pmatrix}.
+$$
+
+**1.3)** Supposons $\chi_f$ scindé. Montrer par récurrence sur $n=\dim E$ que $f$ est triangularisable.
+
+### 2. Propriétés de sommes d'endomorphismes
+
+ⓐ *Somme d'éléments nilpotents*
+
+**2.a.1)** Énoncer la formule du binôme de Newton. Est-elle vraie si les deux éléments ne commutent pas ?
+
+**2.a.2)** En déduire que la somme de deux endomorphismes nilpotents qui commutent est un endomorphisme nilpotent.
+
+ⓑ *Somme d'éléments diagonalisables*
+
+Soient $f$ et $g$ deux endomorphismes diagonalisables. Supposons que $f\circ g=g\circ f$.
+On note $\lambda_1,\dots,\lambda_p$ (resp. $\mu_1,\dots,\mu_q$) les valeurs propres de $f$ (resp. de $g$), associées aux espaces propres $F_1,\dots,F_p$ (resp. $G_1,\dots,G_q$).
+
+**2.b.1)** Montrer que $f\circ g$ et $g\circ f$ ont les mêmes valeurs propres.
+
+**2.b.2)** Montrer que chaque $G_j$ est stable par $f$ et que chaque $F_i$ est stable par $g$.
+
+On pose $H_{ij}=F_i\cap G_j$ ($i=1,\dots,p$ et $j=1,\dots,q$).
+
+**2.b.3)** Montrer que pour tout $i$, $F_i=\displaystyle\bigoplus_{j=1}^q H_{ij}$ (en enlevant ceux qui sont réduits à $\{0\}$).
+
+**2.b.4)** Montrer que pour tout $j$, $G_j=\displaystyle\bigoplus_{i=1}^p H_{ij}$ (idem).
+
+**2.b.5)** En déduire qu'il existe une base de vecteurs propres communs à $f$ et à $g$.
+
+**2.b.6)** En déduire alors que la somme de deux endomorphismes diagonalisables qui commutent est un endomorphisme diagonalisable.
+
+## Partie I
+
+### 3. Réduction en blocs triangulaires
+
+**3.1)** Montrer que toute matrice de $\mathcal{M}_n(\mathbb{C})$ est triangularisable.
+
+::: {.boite .boite-def}
+[Définition – Espace caractéristique]{.boite-titre}
+
+On appelle *espace caractéristique* associé à la valeur propre $\lambda_i$ le sous-espace vectoriel
+
+$$
+N_{\lambda_i}=\operatorname{Ker}(f-\lambda_i\operatorname{Id})^{\alpha_i}.
+$$
+:::
+
+**3.2)** Montrer que $E_\lambda\subset N_\lambda$.
+
+**3.3)** Montrer que les sous-espaces caractéristiques sont stables par $f$.
+
+**3.4)** En supposant $\chi_f(X)$ scindé, c'est-à-dire
+
+$$
+\chi_f(X)=(X-\lambda_1)^{\alpha_1}\cdots(X-\lambda_p)^{\alpha_p}\qquad(\lambda_i\neq\lambda_j),
+$$
+
+montrer qu'il existe une base de $E$ dans laquelle
+
+$$
+\operatorname{Mat}(f)=\begin{pmatrix}
+\begin{matrix}\lambda_1 & & *\\ & \ddots & \\ 0 & & \lambda_1\end{matrix} & \cdots & 0\\
+\vdots & \ddots & \vdots\\
+0 & \cdots & \begin{matrix}\lambda_p & & *\\ & \ddots & \\ 0 & & \lambda_p\end{matrix}
+\end{pmatrix}
+$$
+
+où chaque bloc est de taille $\alpha_i$.
+
+## Partie II
+
+### 4. La réduction de Dunford
+
+Dans cette partie, nous allons démontrer le **théorème** suivant.
+
+::: {.boite .boite-prop}
+[Théorème de décomposition de Dunford]{.boite-titre}
+
+Soit $f$ un endomorphisme dont le polynôme caractéristique est scindé. Alors $f$ se décompose de manière *unique* sous la forme
+
+$$
+f=d+n
+$$
+
+avec $d$ un endomorphisme *diagonalisable* et $n$ un endomorphisme *nilpotent* qui *commutent*.
+:::
+
+ⓐ *Existence*
+
+**4.a.1)** En partant du résultat précédent, montrer qu'il existe $d$ diagonalisable et $n$ nilpotent tels que
+
+$$
+f=d+n.
+$$
+
+**4.a.2)** En déduire que $d$ et $n$ commutent.
+
+ⓑ *Unicité*
+
+Pour montrer que la décomposition est unique, considérons deux décompositions :
+
+$$
+f=d+n,\qquad f=d'+n'.
+$$
+
+**4.b.1)** Montrer que $d$ et $d'$ commutent avec $f$.
+
+Considérons la décomposition de $E$ en somme directe de sous-espaces caractéristiques :
+
+$$
+E=N_{\lambda_1}\oplus\cdots\oplus N_{\lambda_p}.
+$$
+
+Soit $q_i$ le projecteur sur $N_{\lambda_i}$ parallèlement aux autres sous-espaces caractéristiques.
+
+**4.b.2)** Montrer que $E=\displaystyle\bigoplus_{i=1}^p\operatorname{Im}(q_i)$ (on dit que les $q_i$ forment un *système complet de projecteurs*).
+
+**4.b.3)** Soit $\mathcal{B}$ la base adaptée à cette décomposition. Écrire dans cette base la matrice de $q_i$.
+
+**4.b.4)** En déduire que $d=\lambda_1q_1+\cdots+\lambda_pq_p$.
+
+**4.b.5)** Montrer que $d'$ laisse stables les sous-espaces caractéristiques.
+
+**4.b.6)** En déduire que $d'$ commute avec $d$.
+
+**4.b.7)** Montrer de la même façon que $n'$ commute avec $d$.
+
+**4.b.8)** En déduire le **théorème** de décomposition de Dunford.
+
+## Partie III
+
+### 5. La réduction de Jordan
+
+Soit $f$ un endomorphisme dont le polynôme caractéristique est scindé. Nous avons montré que $f$ se décompose sous la forme $f=d+n$.
+
+ⓐ *La réduction des endomorphismes nilpotents*
+
+**5.a.1)** Soit $u$ un endomorphisme nilpotent d'indice de nilpotence $\beta$. Montrer l'équivalence suivante :
+
+$$
+\beta=n\ \text{ et }\ \chi_u(X)=X^n\ \text{ et }\ \pi_u=X^n
+$$
+
+$$
+\iff\exists x\in E,\ x\neq0,\ \text{tel que }\{x,u(x),\dots,u^{n-1}(x)\}\text{ est une base de }E
+$$
+
+::: {.text-center}
+(on dit que $u$ est *cyclique*)
+:::
+
+$$
+\iff\text{il existe une base }\mathcal{B}\text{ telle que}\quad
+\operatorname{Mat}_{\mathcal{B}}(u)=\begin{pmatrix}
+0 & 1 & & 0\\
+ & \ddots & \ddots & \\
+ & & \ddots & 1\\
+0 & & & 0
+\end{pmatrix}.
+$$
+
+**5.a.2)** En notant $K_p=\operatorname{Ker}(u^p)$, montrer que
+
+$$
+\{0\}=K_0\subsetneq K_1\subsetneq K_2\subsetneq\cdots\subsetneq K_{\beta-1}\subsetneq K_\beta=E.
+$$
+
+**5.a.3)** En déduire que pour $p=1,\dots,\beta$, il existe $M_p$ tel que $K_p=K_{p-1}\oplus M_p$.
+
+Nous allons à présent construire ces $M_p$ de manière à avoir $u(M_p)\subset M_{p-1}$.
+Nous les construisons par récurrence descendante en partant de $p=\beta$. On suppose $M_p$ construit.
+
+**5.a.4)** Montrer que $u(M_p)\subset K_{p-1}$ et que $u(M_p)\cap K_{p-2}=\{0\}$.
+
+**5.a.5)** En déduire qu'il existe $G_{p-1}$ tel que $K_{p-1}=K_{p-2}\oplus u(M_p)\oplus G_{p-1}$.
+
+**5.a.6)** En déduire que
+
+$$
+E=\bigoplus_{j=1}^\beta M_j.
+$$
+
+**5.a.7)** Montrer que l'image par $u$ d'une base de $M_p$ est une famille libre de $M_{p-1}$.
+
+**5.a.8)** Construire les bases de $M_1,\dots,M_\beta$ à partir d'une base $\{v_1,\dots,v_{n_\beta}\}$ de $M_\beta$.
+
+ⓑ *Le théorème*
+
+**5.b.1)** Montrer qu'une homothétie possède la même matrice dans toute base.
+
+**5.b.2)** Déduire de tout cela le **Théorème de Jordan**.
+
+**5.b.3)** Montrer qu'une matrice sous forme de Jordan est diagonalisable si et seulement si elle est déjà sous forme diagonale.
+
+**5.b.4)** Montrer que deux matrices $A,B\in\mathcal{M}_n(\mathbb{C})$ sont semblables si et seulement si elles ont la même réduite de Jordan (à l'ordre des blocs près).
+
+::: {.text-center}
+*FIN*
+:::

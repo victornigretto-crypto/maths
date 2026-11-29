@@ -1,13 +1,285 @@
 ---
 title: "La fonction exponentielle"
+subtitle: "Cours de Première"
 description: "Construction de l'exponentielle, définition, relation fonctionnelle, suites géométriques, signe et variations"
 order: 1
 ---
 
-Approche intuitive et construction de l'exponentielle, le nombre $e$, définition et propriétés (relation fonctionnelle, suites $(e^{na})$ géométriques, signe, sens de variation, courbe), puis exercices de cours.
+[Télécharger le cours en PDF](exponentielle.pdf){.btn .btn-outline-primary .btn-sm}
 
-[Télécharger le cours (PDF)](exponentielle.pdf){.btn .btn-primary}
+## Partie A – Cours
 
-<iframe src="exponentielle.pdf" width="100%" height="800" style="border: 1px solid #dee2e6;" title="La fonction exponentielle — Première"></iframe>
+### 1. Approche intuitive
 
-La suite en Terminale : [la fonction exponentielle (Terminale)](../terminale/exponentielle.qmd).
+::: {.text-center}
+*« L'exponentielle, c'est la seule fonction des maths. »*\
+— Christophe Réal, professeur de mathématiques en classe préparatoire
+:::
+
+L'exponentielle décrit toute quantité qui varie proportionnellement à elle-même : croissance d'une population, désintégration radioactive, intérêts composés, refroidissement d'un objet.
+
+#### Construction de l'exponentielle
+
+On cherche une fonction dont la dérivée est elle-même et qui vaut $1$ en $0$ :
+
+$$
+f(0)=1\qquad\text{et}\qquad f'=f.
+$$
+
+Autrement dit : « plus elle monte, plus elle monte ». Et même : « elle monte de ce qu'elle vaut ».
+
+On la construit terme par terme.
+
+On veut $f(0)=1$. On écrit :
+
+$$
+f(x)=1
+$$
+
+La dérivée de $f$ vaut $0$. Or on veut $f'=f$, donc $f'=1$. On ajoute $x$, dont la dérivée vaut $1$ :
+
+$$
+f(x)=1+x
+$$
+
+En $0$, $f$ vaut bien $1$. Mais sa dérivée vaut $1$, et non $1+x$. On ajoute $\frac{x^2}{2}$, dont la dérivée vaut $x$ :
+
+$$
+f(x)=1+x+\frac{x^2}{2}
+$$
+
+Et ainsi de suite. Terme à terme :
+
+$$
+\begin{array}{lllllcllll}
+f(x)=1 & & & & & \xrightarrow{\scriptsize\text{dérivée}} & f'(x)=0 \\[10pt]
+f(x)=1 & +\,x & & & & \xrightarrow{\scriptsize\text{dérivée}} & f'(x)=1 \\[10pt]
+f(x)=1 & +\,x & +\,\dfrac{x^2}{2} & & & \xrightarrow{\scriptsize\text{dérivée}} & f'(x)=1 & +\,x \\[10pt]
+f(x)=1 & +\,x & +\,\dfrac{x^2}{2} & +\,\dfrac{x^3}{3\cdot2} & & \xrightarrow{\scriptsize\text{dérivée}} & f'(x)=1 & +\,x & +\,\dfrac{x^2}{2} \\[10pt]
+f(x)=1 & +\,x & +\,\dfrac{x^2}{2} & +\,\dfrac{x^3}{3\cdot2} & +\,\dfrac{x^4}{4\cdot3\cdot2} & \xrightarrow{\scriptsize\text{dérivée}} & f'(x)=1 & +\,x & +\,\dfrac{x^2}{2} & +\,\dfrac{x^3}{3\cdot2}
+\end{array}
+$$
+
+Au rang $n$, on ajoute le terme
+
+$$
+\frac{x^n}{n(n-1)\cdots2\cdot1}=\frac{x^n}{n!}
+$$
+
+où $n!=n(n-1)\cdots2\cdot1$ se lit « factorielle $n$ ».
+
+On continue à l'infini. On obtient la fonction $f$ :
+
+$$
+\begin{array}{rcccccc}
+f(x)= 1 & +\,x & +\,\dfrac{x^2}{2} & +\,\dfrac{x^3}{3!} & +\,\cdots & +\,\dfrac{x^n}{n!} & +\,\cdots\\[14pt]
+f'(x)= \phantom{1} & 1 & +\,x & +\,\dfrac{x^2}{2} & +\,\cdots & +\,\dfrac{x^{n-1}}{(n-1)!} & +\,\cdots
+\end{array}
+$$
+
+La fonction que nous venons de construire vérifie bien $f(0)=1$ et $f'=f$, si l'on continue la somme à l'infini.
+
+::: {.text-center}
+**Nous venons de construire l'exponentielle.**
+:::
+
+#### Le nombre $e$
+
+On peut montrer qu'il existe un nombre $e$ :
+
+$$
+e=1+1+\frac12+\frac1{3!}+\frac1{4!}+\cdots\approx2{,}718
+$$
+
+et que l'exponentielle est exactement « $e$ puissance $x$ » :
+
+$$
+\exp(x)=e^x
+$$
+
+#### Plusieurs définitions équivalentes
+
+Nous venons de construire l'exponentielle comme une somme infinie. En réalité, il existe plusieurs définitions équivalentes de l'exponentielle. Chacune permet de la construire et de redémontrer tout ce chapitre :
+
+- $\exp(x)=1+x+\dfrac{x^2}{2!}+\cdots+\dfrac{x^n}{n!}+\cdots$
+- $\exp$ est la seule fonction vérifiant $f(0)=1$ et $f'=f$
+- $\exp(x)=e^x$
+
+::: {.boite .boite-rem}
+[Remarque]{.boite-titre}
+
+La somme infinie n'est pas au programme du lycée.
+:::
+
+### 2. Définition et propriétés
+
+::: {.boite .boite-def}
+[Définition]{.boite-titre}
+
+La **fonction exponentielle**, notée $\exp$, est l'unique fonction dérivable sur $\mathbb{R}$ telle que
+
+$$
+\exp'=\exp\qquad\text{et}\qquad\exp(0)=1.
+$$
+
+Elle est définie sur $\mathbb{R}$. On note $e=\exp(1)\approx2{,}718$. Pour tout réel $x$ :
+
+$$
+\exp(x)=e^x
+$$
+:::
+
+::: {.boite .boite-prop}
+[Proposition 1 – Relation fonctionnelle]{.boite-titre}
+
+Pour tous réels $x$ et $y$ :
+
+$$
+e^{x+y}=e^x\,e^y
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+$e^x$ est le nombre $e$ à la puissance $x$. Par les règles de calcul sur les puissances :
+
+$$
+e^{x+y}=e^xe^y
+$$
+
+c'est-à-dire $\exp(x+y)=\exp(x)\exp(y)$.
+:::
+
+::: {.boite .boite-prop}
+[Proposition 2 – La suite $(e^n)$ est géométrique]{.boite-titre}
+
+La suite $(e^n)_{n\in\mathbb{N}}$ est géométrique, de raison $e$ et de premier terme $1$.
+:::
+
+::: {.demo}
+*Démonstration.*
+
+$e^n=(e)^n$ : c'est un nombre fixe à la puissance $n$. C'est donc une suite géométrique de raison $e$.
+:::
+
+::: {.boite .boite-prop}
+[Proposition 3 – La suite $(e^{na})$ est géométrique]{.boite-titre}
+
+Pour tout réel $a$, la suite $u_n=e^{na}$ est géométrique, de raison $e^a$ et de premier terme $1$.
+:::
+
+::: {.demo}
+*Démonstration.*
+
+D'après la proposition 1 :
+
+$$
+u_{n+1}=e^{(n+1)a}=e^{na}\,e^a=e^a\,u_n
+$$
+
+On multiplie toujours par $e^a$ : la suite est géométrique de raison $e^a$.
+:::
+
+#### Proposition 4 – Signe, sens de variation, courbe
+
+On calcule quelques valeurs :
+
+::: {.table-cours}
+| $x$ | $-3$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ | $5$ |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| $e^x$ | $0{,}05$ | $0{,}14$ | $0{,}37$ | $1$ | $2{,}72$ | $7{,}39$ | $20{,}1$ | $148{,}4$ |
+:::
+
+::: {.boite .boite-prop}
+[Proposition 4]{.boite-titre}
+
+- L'exponentielle est toujours positive : $e^x>0$.
+- L'exponentielle est croissante sur $\mathbb{R}$.
+:::
+
+On conjecture aussi les limites (démontrées en Terminale) :
+
+$$
+\lim_{x\to+\infty}e^x=+\infty\qquad\qquad\lim_{x\to-\infty}e^x=0
+$$
+
+::: {.figure-cours}
+![](figures/exp-variations.svg){width=560 fig-alt="Tableau de variations de l'exponentielle : exp'(x) = e^x est positive ; exp croît de 0 en moins l'infini à plus l'infini, en passant par 1 en 0 et e en 1."}
+:::
+
+::: {.figure-cours}
+![](figures/exp-courbe.svg){width=380 fig-alt="Courbe de y = e^x passant par (0 ; 1) et (1 ; e), avec sa tangente y = 1 + x en 0."}
+:::
+
+La tangente en $0$ a pour équation $y=1+x$ : ce sont les deux premiers termes de la construction.
+
+## Partie B – Exercices de cours
+
+### Exercice 1 – Calculs sur l'exponentielle et résultats classiques
+
+::: {.boite .boite-prop}
+[Proposition 1]{.boite-titre}
+
+$$
+\sqrt e=e^{\frac12}=\exp\!\left(\tfrac12\right)\qquad\qquad\frac1e=e^{-1}=\exp(-1)
+$$
+
+Et pour tout réel $x$ et tout entier $n$ :
+
+$$
+\exp(-x)=\frac{1}{\exp(x)}\qquad\qquad\exp(nx)=\exp(x)^n
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+La fonction exponentielle est égale à $e^x$ : elle vérifie les propriétés d'une puissance. *Racine.* D'après la relation fonctionnelle :
+
+$$
+\left(e^{\frac12}\right)^2=e^{\frac12}\,e^{\frac12}=e^{\frac12+\frac12}=e^1=e
+$$
+
+Comme $e^{\frac12}>0$, on a $e^{\frac12}=\sqrt e$.
+
+*Inverse.* De même :
+
+$$
+e^x\,e^{-x}=e^{x-x}=e^0=1
+$$
+
+Donc $e^{-x}=\dfrac1{e^x}$. Avec $x=1$, on obtient $e^{-1}=\dfrac1e$.
+
+*Puissance.*
+
+$$
+\exp(x)^n=\underbrace{e^x\,e^x\cdots e^x}_{n\text{ fois}}=e^{x+x+\cdots+x}=e^{nx}
+$$
+:::
+
+::: {.boite .boite-prop}
+[Proposition 2]{.boite-titre}
+
+La fonction exponentielle est infiniment dérivable, et toutes ses dérivées sont égales à l'exponentielle :
+
+$$
+\exp'=\exp''=\exp'''=\cdots=\exp
+$$
+:::
+
+::: {.demo}
+*Démonstration.*
+
+Par définition, $\exp'=\exp$. Donc $\exp'$ est elle aussi dérivable, et
+
+$$
+\exp''=(\exp')'=\exp'=\exp
+$$
+
+On recommence : $\exp$ est dérivable autant de fois qu'on veut, et toutes ses dérivées valent $\exp$.
+:::
+
+::: {.text-center}
+*Fin du cours de Première.* La suite en Terminale : [la fonction exponentielle (Terminale)](../terminale/exponentielle.qmd).
+:::
