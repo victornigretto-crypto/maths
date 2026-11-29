@@ -18,7 +18,7 @@ Devoirs et examens blancs en PDF, avec leurs corrigés. La difficulté est noté
 |---|---|---|---|---|---|
 | Réduction de Jordan | Algèbre linéaire, Matrices, Réduction de Jordan | 4 h | 4/10 | [PDF](licence/reduction-jordan/sujet.pdf) | — |
 | Dualité | Formes linéaires, base duale, codual, bipolaire, hyperplans fermés | 4 h | 7/10 | [PDF](concours/dualite/sujet.pdf) | [PDF](concours/dualite/corrige.pdf) |
-| Convexité | Convexité, cordes et dualité de Fenchel | 4 h | 9/10 | [PDF](concours/convexite-fenchel/sujet.pdf) | *Bientôt* |
+| Convexité | Convexité, cordes et dualité de Fenchel | 4 h | 9/10 | [PDF](concours/convexite-fenchel/sujet.pdf) | [PDF](concours/convexite-fenchel/corrige.pdf) |
 
 ## Échelle de difficulté {#echelle}
 
