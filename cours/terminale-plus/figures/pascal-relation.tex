@@ -1,0 +1,22 @@
+\documentclass[tikz,dvisvgm,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\definecolor{vert}{RGB}{20,110,70}
+\definecolor{gris}{RGB}{90,90,90}
+\begin{document}
+\begin{tikzpicture}[x=1.3cm,y=1.1cm]
+\foreach \n/\row in {3/{1,3,3,1}, 4/{1,4,6,4,1}, 5/{1,5,10,10,5,1}} {
+  \node[gris!80, font=\small] at (-4.6,-\n) {$n = \n$};
+  \foreach \v [count=\k from 0] in \row {
+    \node (q\n\k) at ({\k - \n/2}, -\n) {$\v$};
+  }
+}
+\draw[->, vert, thick] (q41) -- (q52);
+\draw[->, vert, thick] (q42) -- (q52);
+\node[vert, font=\small, anchor=north] at (q41.south west) {$\binom{4}{1}$};
+\node[vert, font=\small, anchor=north] at (q42.south east) {$\binom{4}{2}$};
+\node[vert, font=\small, anchor=north] at ([yshift=-0.1cm]q52.south) {$\binom{5}{2}$};
+\node[vert, font=\small, anchor=west] at (3.6,-4.5) {$4 + 6 = 10$};
+\end{tikzpicture}
+\end{document}

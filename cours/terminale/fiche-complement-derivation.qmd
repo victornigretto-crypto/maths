@@ -1,0 +1,43 @@
+---
+title: "Complément sur la dérivation"
+subtitle: "Fiche de révision – Dérivées"
+description: "Fiche de révision : la formule de composition et le tableau des dérivées"
+---
+
+[Télécharger la fiche en PDF](fiche-complement-derivation.pdf){.btn .btn-outline-primary .btn-sm}
+
+::: {.column-margin .lien-fiche}
+**Le cours**\
+[Complément sur la dérivation](complement-derivation.qmd) : la formule expliquée, avec exercices corrigés.
+:::
+
+::: {.boite .boite-def}
+[La formule à retenir]{.boite-titre}
+
+::: {.text-center}
+[$\displaystyle (v \circ u)' = u' \times (v' \circ u)$]{.formule-principale}
+
+c'est-à-dire $\quad\Big(v\big(\,u(x)\,\big)\Big)' = u'(x)\; v'\big(\,u(x)\,\big)$
+
+<small>C'est **cette formule qui démontre toutes les autres** formules ci-dessous : il suffit de choisir $v$ ($v = \exp$, $v = \sqrt{\cdot}$, $v(x) = x^n$, $v(x) = \frac1x$…).</small>
+:::
+:::
+
+::: {.table-cours .tableau-derivees}
+| **Fonction** | **Dérivée** |
+|:-:|:-:|
+| $k$ (constante) | $0$ |
+| $x$ | $1$ |
+| $x^n$ | $n\,x^{n-1}$ |
+| $\dfrac{1}{x}$ | $-\dfrac{1}{x^2}$ |
+| $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ |
+| $e^x$ | $e^x$ |
+| $u + v$ | $u' + v'$ |
+| $k\,u$ | $k\,u'$ |
+| $u\,v$ | $u'v + uv'$ |
+| $\dfrac{u}{v}$ | $\dfrac{u'v - uv'}{v^2}$ |
+| $u^n$ | $n\,u'\,u^{n-1}$ |
+| $\dfrac{1}{u}$ | $-\dfrac{u'}{u^2}$ |
+| $\sqrt{u}$ | $\dfrac{u'}{2\sqrt{u}}$ |
+| $e^{u}$ | $u'\,e^{u}$ |
+:::

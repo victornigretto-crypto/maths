@@ -1,0 +1,226 @@
+---
+title: "Complément sur la dérivation"
+subtitle: "Dérivation : la formule de composition"
+description: "La formule de composition (v∘u)' = u' × (v'∘u) et les formules qui en découlent"
+order: 1
+---
+
+[Télécharger le cours en PDF](complement-derivation.pdf){.btn .btn-outline-primary .btn-sm}
+
+::: {.column-margin .lien-fiche}
+**Fiche de révision**\
+[Complément sur la dérivation](fiche-complement-derivation.qmd) : toutes les dérivées sur une page.
+:::
+
+## 1. La seule formule à retenir
+
+Dans tout ce chapitre, il n'y a qu'une seule vraie formule à connaître. Toutes les autres en découlent :
+
+::: {.boite-formule}
+[$\displaystyle (v \circ u)' = u' \times (v' \circ u)$]{.formule-principale}
+
+c'est-à-dire, pour tout $x$ : $\quad\big(v(u(x))\big)' = u'(x)\, v'\big(u(x)\big)$
+:::
+
+**Comment lire $v \circ u$ ?** L'écriture $v \circ u$ est abstraite. Pour la comprendre, il faut la réécrire en $v\big(u(x)\big)$, en mettant de **grosses parenthèses autour du $u$** :
+
+$$
+(v \circ u)(x) \;=\; v\Big(\; u(x) \;\Big)
+$$
+
+On voit alors ce qui se passe : on calcule d'abord $u(x)$, puis on *applique* la fonction $v$ à tout ce bloc. La fonction $u$ est « à l'intérieur », la fonction $v$ est « à l'extérieur ».
+
+::: {.boite .boite-exo}
+[Exercice 1]{.boite-titre}
+
+Soit $f$ une fonction et $n$ un entier naturel. Écrire la fonction $x \mapsto \big(f(x)\big)^n$ sous la forme d'une composée $v \circ u$. Qui est $v$ ? Qui est $u$ ?
+:::
+
+::: {.boite .boite-corrige}
+[Corrigé]{.boite-titre}
+
+Il faut se demander : **« qui se *prend* une puissance $n$ ? »**
+
+C'est $f$ qui se la prend. Donc $f$ se voit appliquer la fonction « puissance $n$ ». On met de grosses parenthèses autour de $f(x)$ :
+
+$$
+\begin{array}{c}
+\Big(\; f(x) \;\Big)^{n} \\[3mm]
+\big\updownarrow \\[1mm]
+v\Big(\; u(x) \;\Big)
+\end{array}
+$$
+
+Le bloc entre parenthèses, $f(x)$, devient $u(x)$ ; ce qu'on fait subir au bloc (la puissance $n$) devient $v$.
+
+$$
+\boxed{\;v(x) = x^n \qquad\text{et}\qquad u(x) = f(x)\;}
+$$
+:::
+
+## 2. Appliquer la formule
+
+::: {.boite .boite-exo}
+[Exercice 2]{.boite-titre}
+
+En utilisant la formule $(v \circ u)' = u' \times (v' \circ u)$, dériver les fonctions suivantes :
+
+$$
+f(x) = (x^2+2)^2, \qquad g(x) = e^{x^2+x+1}, \qquad h(x) = \sqrt{x^2+x+1}.
+$$
+:::
+
+**Méthode.**
+
+1) **Identifier qui est $u$, qui est $v$.** Si tu as un doute : *teste !* Prends une valeur de $x$, calcule $u(x)$ puis $v$ de ce résultat, et vérifie que tu retombes sur $f(x)$.
+2) **Écrire $u$, $u'$, $v$, $v'$** bien espacés : $u$ en haut à gauche, $u'$ en haut à droite, $v$ en bas à gauche, $v'$ en bas à droite.
+3) **Écrire la formule** $(v \circ u)' = u' \times (v' \circ u)$, **puis remplacer**.
+
+::: {.boite .boite-corrige}
+[Corrigé]{.boite-titre}
+
+**a) $f(x) = (x^2+2)^2$**
+
+*1) Identifier.* Qui se prend le carré ? Le bloc $x^2+2$ :
+
+$$
+f(x) = \Big(\; x^2+2 \;\Big)^{2} = v\Big(\; u(x) \;\Big).
+$$
+
+*Test* avec $x = 1$ : $u(1) = 1^2+2 = 3$, puis $v(3) = 3^2 = 9$. Et $f(1) = (1+2)^2 = 9$. ✓
+
+*2) $u$, $u'$, $v$, $v'$.*
+
+$$
+\begin{array}{ll}
+u(x) = x^2+2 & \hspace{2.5cm} u'(x) = 2x \\[2mm]
+v(x) = x^2 & \hspace{2.5cm} v'(x) = 2x
+\end{array}
+$$
+
+*3) Formule.* $(v \circ u)'(x) = u'(x)\, v'\big(u(x)\big)$. Ici $v'\big(u(x)\big) = 2\,u(x) = 2(x^2+2)$, donc
+
+$$
+f'(x) = 2x \cdot 2(x^2+2)
+\qquad\text{soit}\qquad
+\boxed{\,f'(x) = 4x(x^2+2)\,}
+$$
+
+------------------------------------------------------------------------
+
+**b) $g(x) = e^{x^2+x+1}$**
+
+*1) Identifier.* Qui se prend l'exponentielle ? Le bloc $x^2+x+1$ :
+
+$$
+g(x) = \exp\Big(\; x^2+x+1 \;\Big) = v\Big(\; u(x) \;\Big).
+$$
+
+*2) $u$, $u'$, $v$, $v'$.*
+
+$$
+\begin{array}{ll}
+u(x) = x^2+x+1 & \hspace{2.5cm} u'(x) = 2x+1 \\[2mm]
+v(x) = e^x & \hspace{2.5cm} v'(x) = e^x
+\end{array}
+$$
+
+*3) Formule.* $(v \circ u)'(x) = u'(x)\, v'\big(u(x)\big)$. Ici $v'\big(u(x)\big) = e^{u(x)} = e^{x^2+x+1}$, donc
+
+$$
+\boxed{\,g'(x) = (2x+1)\,e^{x^2+x+1}\,}
+$$
+
+------------------------------------------------------------------------
+
+**c) $h(x) = \sqrt{x^2+x+1}$**
+
+*Remarque.* $x^2+x+1$ a pour discriminant $\Delta = 1 - 4 = -3 < 0$, donc $x^2+x+1 > 0$ pour tout réel $x$ : $h$ est définie et dérivable sur $\mathbb{R}$.
+
+*1) Identifier.* Qui se prend la racine ? Le bloc $x^2+x+1$ :
+
+$$
+h(x) = \sqrt{\Big(\; x^2+x+1 \;\Big)} = v\Big(\; u(x) \;\Big).
+$$
+
+*2) $u$, $u'$, $v$, $v'$.*
+
+$$
+\begin{array}{ll}
+u(x) = x^2+x+1 & \hspace{2.5cm} u'(x) = 2x+1 \\[2mm]
+v(x) = \sqrt{x} & \hspace{2.5cm} v'(x) = \dfrac{1}{2\sqrt{x}}
+\end{array}
+$$
+
+*3) Formule.* $(v \circ u)'(x) = u'(x)\, v'\big(u(x)\big)$. Ici $v'\big(u(x)\big) = \dfrac{1}{2\sqrt{u(x)}} = \dfrac{1}{2\sqrt{x^2+x+1}}$, donc
+
+$$
+\boxed{\,h'(x) = \frac{2x+1}{2\sqrt{x^2+x+1}}\,}
+$$
+:::
+
+## 3. Les formules qui en découlent
+
+::: {.boite-formule}
+**Théorème.** Pour $u$ et $v$ dérivables (avec $u > 0$ pour la racine, $v \neq 0$ pour le quotient) et $n$ entier naturel non nul :
+
+$$
+\big(e^{u}\big)' = u'\,e^{u}
+\qquad
+\big(\sqrt{u}\,\big)' = \frac{u'}{2\sqrt{u}}
+\qquad
+\big(u^{n}\big)' = n\,u'\,u^{n-1}
+\qquad
+\Big(\frac{u}{v}\Big)' = \frac{u'v - uv'}{v^{2}}
+$$
+:::
+
+**Démonstration.** Ces formules sont des conséquences de la formule $(v \circ u)' = u' \times (v' \circ u)$ appliquée à des cas particuliers ($v = \exp$, $v = \sqrt{\cdot}$, $v(x) = x^n$ ; pour le quotient, on l'applique à $\dfrac{1}{v}$, puis on utilise la dérivée d'un produit). Je vous recommande vivement de les démontrer vous-même en exercice.
+
+::: {.boite .boite-exo}
+[Exercice 3]{.boite-titre}
+
+Dériver la fonction $x \mapsto x^n$ (où $n$ est un entier naturel non nul) en l'écrivant sous la forme $v \circ u$.
+:::
+
+::: {.boite .boite-corrige}
+[Corrigé]{.boite-titre}
+
+*1) Identifier.* Qui se prend la puissance $n$ ? Le bloc $x$ tout seul :
+
+$$
+x^n = \Big(\; x \;\Big)^{n} = v\Big(\; u(x) \;\Big).
+$$
+
+*2) $u$, $u'$, $v$, $v'$.*
+
+$$
+\begin{array}{ll}
+u(x) = x & \hspace{2.5cm} u'(x) = 1 \\[2mm]
+v(x) = x^n & \hspace{2.5cm} v'(x) = n\,x^{n-1}
+\end{array}
+$$
+
+*3) Formule.* $(v \circ u)'(x) = u'(x)\, v'\big(u(x)\big)$. Ici $v'\big(u(x)\big) = n\,\big(u(x)\big)^{n-1} = n\,x^{n-1}$, donc
+
+$$
+(x^n)' = 1 \times n\,x^{n-1}
+\qquad\text{soit}\qquad
+\boxed{\,(x^n)' = n\,x^{n-1}\,}
+$$
+
+::: {.boite-warn}
+⚠️ **Attention à ne pas confondre la dérivée de $u^n$ et celle de $x^n$.**
+
+- Pour $x^n$ : la fonction à l'intérieur est $x$, et **la dérivée de $x$ vaut $1$**. En appliquant la formule de $u^n$, on obtient
+  $$
+  (x^n)' = n \times (1) \times x^{n-1} = n\,x^{n-1}.
+  $$
+- Pour $u^n$ : $u$ est une fonction quelconque, sa dérivée $u'$ **ne vaut pas $1$** en général. Il ne faut pas l'oublier :
+  $$
+  (u^n)' = n\,u'\,u^{n-1}.
+  $$
+
+Exemple : $\big((x^2+2)^2\big)' = 2 \times \underbrace{2x}_{u'} \times (x^2+2)$, et non $2(x^2+2)$.
+:::
+:::

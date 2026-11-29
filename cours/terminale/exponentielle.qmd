@@ -375,3 +375,7 @@ On conclut avec la proposition 6.
 | Croissances comparées | $\displaystyle\lim_{+\infty}\frac{e^x}{x^n}=+\infty,\quad\lim_{-\infty}x^ne^x=0$ |
 | Équations différentielles | $y'=ay\Rightarrow y=Ce^{ax}$ ; $\;y'=ay+b\Rightarrow y=Ce^{ax}-\dfrac ba$ |
 :::
+
+::: {.text-center}
+Pour aller plus loin (hors programme) : [convergence de la série, relation fonctionnelle et exp(x) = e^x démontrées](../terminale-plus/exponentielle.qmd).
+:::

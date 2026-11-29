@@ -36,6 +36,33 @@
 .boite-prop { --boite-couleur: #146e46; }
 .boite-rem  { --boite-couleur: #8a8a8a; }
 .boite-question { --boite-couleur: #222; border-radius: 6px; overflow: hidden; }
+.boite-exo     { --boite-couleur: #666; background: transparent; border-radius: 4px; overflow: hidden; }
+.boite-corrige { --boite-couleur: #14783c; border-radius: 4px; overflow: hidden; }
+
+/* Encadrés sans titre : formule à retenir (bleu, centrée) et mise en garde (rouge) */
+.boite-formule, .boite-warn {
+  margin: 1.25rem 0;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+}
+.boite-formule {
+  border: 2px solid #1e4696;
+  background: color-mix(in srgb, #1e4696 6%, transparent);
+  text-align: center;
+}
+.boite-warn {
+  border: 1px solid #be1e1e;
+  background: color-mix(in srgb, #be1e1e 5%, transparent);
+}
+.formule-principale { display: inline-block; margin: 0.3rem 0; }
+.formule-principale .katex { font-size: 1.6em; }
+
+/* Lien vers la fiche de révision, dans la marge droite du cours */
+.lien-fiche {
+  border-left: 3px solid #1e4696;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.9rem;
+}
 
 /* Démonstrations : texte courant avec un filet discret, terminé par un carré */
 .demo {
@@ -60,6 +87,9 @@
 
 /* Tableaux de valeurs et résumés */
 .table-cours table { margin: 1rem auto; width: auto; }
+.table-chapitres table { width: 100%; }
+.tableau-derivees table { min-width: min(30rem, 100%); font-size: 1.1rem; }
+.tableau-derivees td, .tableau-derivees th { border: 1px solid #9aa5b8; padding: 0.55rem 1.5rem; }
 
 /* Mode sombre éventuel : on garde des fonds lisibles */
 @media (prefers-color-scheme: dark) {

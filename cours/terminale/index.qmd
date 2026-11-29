@@ -1,11 +1,14 @@
 ---
 title: "Cours — Terminale spécialité"
-listing:
-  contents: "*.qmd"
-  type: table
-  sort: "order"
-  fields: [title, description]
-  field-display-names:
-    title: Chapitre
-    description: Contenu
+toc: false
 ---
+
+::: {.table-cours .table-chapitres}
+| Chapitre | Cours | Fiche de révision |
+|:--|:--|:--|
+| Dérivation | [Complément sur la dérivation](complement-derivation.qmd) | [Complément sur la dérivation](fiche-complement-derivation.qmd) |
+| Fonction exponentielle | [La fonction exponentielle](exponentielle.qmd) | — |
+| Géométrie dans l'espace | — | [Géométrie dans l'espace](geometrie-espace.qmd) |
+:::
+
+Pour aller au-delà du programme : [Terminale – Aller plus loin](../terminale-plus/index.qmd).
