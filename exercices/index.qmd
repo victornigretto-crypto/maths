@@ -9,4 +9,5 @@ Fiches d'exercices en PDF, avec leurs corrigés.
 
 | Fiche | Thèmes | Énoncé | Corrigé |
 |---|---|---|---|
+| Dérivation | Calcul de dérivées : composée, produit, quotient, cosinus et sinus, logarithme, intégrales ; 9 exercices du niveau 2 au niveau 10 | [PDF](terminale/derivation/enonce.pdf) | [PDF](terminale/derivation/corrige.pdf) |
 | Géométrie dans l'espace | Droites, plans, produit scalaire, alignement | [PDF](terminale/geometrie-espace/enonce.pdf) | [PDF](terminale/geometrie-espace/corrige.pdf) |
