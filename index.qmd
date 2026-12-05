@@ -9,3 +9,7 @@ Cours et sujets d'entraînement de mathématiques, du lycée (Première, Termina
 - **[Cours](cours/terminale/index.qmd)** : l'essentiel de chaque chapitre, avec définitions, théorèmes et méthodes.
 - **[Exercices](exercices/index.qmd)** : fiches d'exercices en PDF, avec leurs corrigés.
 - **[Sujets](sujets/index.qmd)** : devoirs et examens blancs en PDF, avec leurs corrigés et une [échelle de difficulté](sujets/index.qmd#echelle).
+
+::: {.column-page .text-center .my-4}
+![](images/carte-mathematiques.jpg){fig-alt="Carte des mathématiques : une île de montagnes dont chaque sommet est un domaine (probabilités et statistiques, analyse, topologie, algèbre, géométrie, théorie des nombres, combinatoire, maths appliquées), avec leurs notions étagées du bas vers le sommet ; sous la mer, les fondations : théorie des ensembles, logique, théorie des catégories." style="width:100%; height:auto; border-radius:8px;"}
+:::
