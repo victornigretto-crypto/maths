@@ -11,6 +11,10 @@ lang: fr
 
 website:
   title: "Victor Nigretto — Mathématiques"
+  # Adresse publique : active la génération de sitemap.xml (référencement Google)
+  site-url: "https://victornigretto-crypto.github.io/maths/"
+  description: "Cours, fiches de révision, exercices corrigés et sujets de mathématiques, de la Première à la Licence."
+  open-graph: true
   search: true
   navbar:
     left:
