@@ -1,0 +1,19 @@
+\documentclass[tikz,dvisvgm,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\newcommand{\Pc}{\mathcal{P}}
+\newcommand{\vn}{\vec{n}}
+\begin{document}
+\begin{tikzpicture}[scale=1,>=stealth]
+  \filldraw[fill=black!10,draw=black,thick] (0,0) -- (5,0) -- (6.5,1.8) -- (1.5,1.8) -- cycle;
+  \node at (0.7,0.3) {$\Pc$};
+  \fill (3.2,0.9) circle (1.5pt);
+  \draw[->,very thick] (3.2,0.9) -- (3.2,2.1) node[right] {$\vn$};
+  \filldraw[fill=black!22,draw=black,thick,fill opacity=0.9] (0,2.7) -- (5,2.7) -- (6.5,4.5) -- (1.5,4.5) -- cycle;
+  \node at (0.7,3.0) {$\Pc'$};
+  \fill (3.2,3.6) circle (1.5pt);
+  \draw[->,very thick] (3.2,3.6) -- (3.2,4.9) node[right] {$\vn\,'$};
+  \draw[dotted] (3.2,2.1) -- (3.2,3.6);
+\end{tikzpicture}
+\end{document}

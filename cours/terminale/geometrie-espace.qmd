@@ -11,7 +11,7 @@ Dans toute la fiche, l'espace est muni d'un repère orthonormé $(O\,;\vec\imath
 
 Pour s'entraîner : la [fiche d'exercices de géométrie dans l'espace](../../exercices/index.qmd) et le [devoir de géométrie dans l'espace](../../sujets/index.qmd).
 
-## Les 18 méthodes
+## Les 20 méthodes
 
 **Points et vecteurs**
 
@@ -38,13 +38,15 @@ Pour s'entraîner : la [fiche d'exercices de géométrie dans l'espace](../../ex
 12. [Déterminer une équation cartésienne d'un plan.](#q12)
 13. [Lire un vecteur normal dans une équation cartésienne.](#q13)
 14. [Vérifier qu'un point appartient à un plan.](#q14)
-15. [Déterminer la position relative d'une droite et d'un plan, et leur éventuel point d'intersection.](#q15)
-16. [Montrer que deux plans sont parallèles ou sécants.](#q16)
+15. [Montrer que deux plans sont parallèles.](#q15)
+16. [Montrer que deux plans sont orthogonaux.](#q16)
+17. [Étudier la position relative de deux plans (cas général).](#q17)
+18. [Déterminer la position relative d'une droite et d'un plan, et leur éventuel point d'intersection.](#q18)
 
 **Projeté orthogonal et distance**
 
-17. [Déterminer le projeté orthogonal d'un point sur un plan.](#q17)
-18. [Calculer la distance d'un point à un plan.](#q18)
+19. [Déterminer le projeté orthogonal d'un point sur un plan.](#q19)
+20. [Calculer la distance d'un point à un plan.](#q20)
 
 ## Points et vecteurs
 
@@ -262,12 +264,18 @@ Déterminer une équation cartésienne d'un plan.
 
 **Méthode**
 
-Il faut **un vecteur normal** $\vec n\begin{pmatrix}a\\b\\c\end{pmatrix}$ et **un point $A$ du plan**.
+L'équation cartésienne d'un plan s'écrit
 
-1) Le plan a une équation de la forme $ax+by+cz+d=0$.
-2) On trouve $d$ en remplaçant $x$, $y$, $z$ par les coordonnées de $A$.
+$$
+ax+by+cz+d=0,
+$$
 
-*Justification :* $M\in\mathcal{P}\iff\overrightarrow{AM}\cdot\vec n=0$.
+où $\vec n\begin{pmatrix}a\\b\\c\end{pmatrix}$ est un **vecteur normal** au plan.
+
+- $a$, $b$, $c$ : ce sont les coordonnées du vecteur normal.
+- $d$ : on le trouve en remplaçant $x$, $y$, $z$ par les coordonnées d'un **point appartenant au plan**.
+
+Tous les points $M(x\,;y\,;z)$ appartenant au plan vérifient donc l'équation $ax+by+cz+d=0$.
 
 **Exemple**
 
@@ -289,14 +297,14 @@ Lire un vecteur normal dans une équation cartésienne.
 
 **Méthode**
 
-Si $\mathcal{P} :\ ax+by+cz+d=0$, alors $\vec n\begin{pmatrix}a\\b\\c\end{pmatrix}$ est normal à $\mathcal{P}$ : ce sont les coefficients de $x$, $y$, $z$.
+Si $\mathcal{P} :\ ax+by+cz+d=0$, alors $\vec n\begin{pmatrix}a\\b\\c\end{pmatrix}$ est normal à $\mathcal{P}$ : ce sont les **coefficients de $x$, $y$, $z$**.
 
-**Attention :** une variable absente a un coefficient nul.
+**Attention :** une variable absente a un coefficient **nul**.
 
 **Exemple**
 
-- $3x-y+2z-5=0$ donne $\vec n\begin{pmatrix}3\\-1\\2\end{pmatrix}$
-- $x-2z+1=0$ (pas de $y$) donne $\vec n\begin{pmatrix}1\\0\\-2\end{pmatrix}$
+- $3x-y+2z-5=0$ donne $\boxed{\vec n\begin{pmatrix}3\\-1\\2\end{pmatrix}}$
+- $x-2z+1=0$ (pas de $y$) donne $\boxed{\vec n\begin{pmatrix}1\\0\\-2\end{pmatrix}}$
 
 ::: {#q14 .boite .boite-question}
 [Question 14]{.boite-titre}
@@ -306,10 +314,98 @@ Vérifier qu'un point appartient à un plan.
 
 **Méthode**
 
-On remplace $x$, $y$, $z$ par les coordonnées du point dans l'équation cartésienne. Le point appartient au plan $\iff$ on obtient $0$.
+Le plan a pour équation cartésienne $ax+by+cz+d=0$. On remplace $x$, $y$, $z$ par les coordonnées du point : le point appartient au plan $\iff$ on obtient $0$.
+
+**Exemple**
+
+$\mathcal{P} :\ -2x+y+z+1=0$ et $D(4\,;1\,;6)$ : $-2\cdot4+1+6+1=0$, donc $\boxed{D\in\mathcal{P}}$.
 
 ::: {#q15 .boite .boite-question}
 [Question 15]{.boite-titre}
+
+Montrer que deux plans sont parallèles.
+:::
+
+::: {.figure-cours}
+![](figures/plans-paralleles.svg){width=260 fig-alt="Deux plans parallèles P et P', l'un au-dessus de l'autre, avec leurs vecteurs normaux n et n' alignés."}
+:::
+
+**Méthode**
+
+Deux plans sont parallèles $\iff$ leurs vecteurs normaux $\vec n$ et $\vec n\,'$ sont **colinéaires**, c'est-à-dire qu'il existe un réel $k$ tel que $\vec n=k\,\vec n\,'$.
+
+- **Avec les équations cartésiennes** $\mathcal{P} :\ ax+by+cz+d=0$ et $\mathcal{P}' :\ a'x+b'y+c'z+d'=0$ : on lit $\vec n\begin{pmatrix}a\\b\\c\end{pmatrix}$ et $\vec n\,'\begin{pmatrix}a'\\b'\\c'\end{pmatrix}$ ([question 13](#q13)), puis on cherche $k$ tel que
+  $$
+  a=k\,a',\qquad b=k\,b',\qquad c=k\,c'.
+  $$
+- **Avec des représentations paramétriques**
+  $$
+  \mathcal{P} :\ \begin{cases}x=x_A+s\,\alpha+t\,\alpha'\\y=y_A+s\,\beta+t\,\beta'\\z=z_A+s\,\gamma+t\,\gamma'\end{cases}\quad s,t\in\mathbb{R}
+  $$
+  on lit deux vecteurs directeurs du plan, $\vec u\begin{pmatrix}\alpha\\\beta\\\gamma\end{pmatrix}$ et $\vec v\begin{pmatrix}\alpha'\\\beta'\\\gamma'\end{pmatrix}$. On calcule d'abord un vecteur normal $\vec n$ avec $\vec n\cdot\vec u=0$ et $\vec n\cdot\vec v=0$ ([question 10](#q10)), puis on compare les vecteurs normaux comme ci-dessus.
+
+  *(La représentation paramétrique d'un plan n'est pas au programme de Terminale ; au bac, les plans sont donnés par une équation cartésienne.)*
+
+**Exemple**
+
+$\mathcal{P} :\ 2x-y+3z-1=0$ et $\mathcal{P}' :\ -4x+2y-6z+5=0$.
+
+$\vec n\begin{pmatrix}2\\-1\\3\end{pmatrix}$ et $\vec n\,'\begin{pmatrix}-4\\2\\-6\end{pmatrix}$ : on a $\vec n\,'=-2\,\vec n$, les vecteurs normaux sont colinéaires.
+
+::: {.encadre}
+$\mathcal{P}$ et $\mathcal{P}'$ sont parallèles.
+:::
+
+::: {#q16 .boite .boite-question}
+[Question 16]{.boite-titre}
+
+Montrer que deux plans sont orthogonaux.
+:::
+
+::: {.figure-cours}
+![](figures/plans-orthogonaux.svg){width=290 fig-alt="Deux plans orthogonaux P et P' qui se coupent à angle droit suivant une droite en pointillés, avec leurs vecteurs normaux n et n'."}
+:::
+
+**Méthode**
+
+Deux plans sont orthogonaux $\iff$ leurs vecteurs normaux $\vec n$ et $\vec n\,'$ sont **orthogonaux**, c'est-à-dire $\vec n\cdot\vec n\,'=0$.
+
+- **Avec les équations cartésiennes** $\mathcal{P} :\ ax+by+cz+d=0$ et $\mathcal{P}' :\ a'x+b'y+c'z+d'=0$ :
+  $$
+  \mathcal{P}\perp\mathcal{P}'\iff\vec n\cdot\vec n\,'=aa'+bb'+cc'=0.
+  $$
+- **Avec des représentations paramétriques** (même forme qu'à la [question 15](#q15)) : on calcule d'abord un vecteur normal de chaque plan ([question 10](#q10)), puis on vérifie que leur produit scalaire est nul.
+
+**Exemple**
+
+$\mathcal{P} :\ x+2y-z+3=0$ et $\mathcal{P}' :\ 3x-y+z-2=0$, donc $\vec n\begin{pmatrix}1\\2\\-1\end{pmatrix}$ et $\vec n\,'\begin{pmatrix}3\\-1\\1\end{pmatrix}$.
+
+$$
+\vec n\cdot\vec n\,'=1\cdot3+2\cdot(-1)+(-1)\cdot1=3-2-1=0,\qquad\boxed{\mathcal{P}\perp\mathcal{P}'}
+$$
+
+::: {#q17 .boite .boite-question}
+[Question 17]{.boite-titre}
+
+Étudier la position relative de deux plans (cas général).
+:::
+
+**Méthode**
+
+On note $\vec n$ et $\vec n\,'$ les vecteurs normaux de $\mathcal{P}$ et $\mathcal{P}'$.
+
+1) **On vérifie s'ils sont parallèles** ([question 15](#q15)) : $\vec n$ et $\vec n\,'$ colinéaires ?\
+   Si oui, on vérifie s'ils sont **disjoints** : on prend un point de $\mathcal{P}$ et on teste s'il appartient à $\mathcal{P}'$ ([question 14](#q14)).
+    - Il n'appartient pas à $\mathcal{P}'$ : les plans sont **strictement parallèles** (disjoints).
+    - Il appartient à $\mathcal{P}'$ : les plans sont **confondus**.
+2) **Sinon, on vérifie s'ils sont orthogonaux** ([question 16](#q16)) : $\vec n\cdot\vec n\,'=0$ ?\
+   Si oui, les plans sont **perpendiculaires** : ils sont sécants, et ils se coupent « à angle droit ».
+3) **Sinon, les plans sont sécants** (non perpendiculaires) : $\vec n$ et $\vec n\,'$ ne sont pas colinéaires, donc les plans se coupent suivant une **droite**.
+
+*À retenir : deux plans de l'espace sont soit parallèles (strictement ou confondus), soit sécants suivant une droite ; les plans orthogonaux sont un cas particulier de plans sécants.*
+
+::: {#q18 .boite .boite-question}
+[Question 18]{.boite-titre}
 
 Déterminer la position relative d'une droite et d'un plan, et leur éventuel point d'intersection.
 :::
@@ -331,27 +427,10 @@ $$
 \mathcal{P} :\ -2x+y+z+1=0\qquad\qquad d :\ \begin{cases}x=1+t\\y=-t\\z=3t\end{cases}\quad t\in\mathbb{R}
 $$
 
-::: {#q16 .boite .boite-question}
-[Question 16]{.boite-titre}
-
-Montrer que deux plans sont parallèles ou sécants.
-:::
-
-::: {.figure-cours}
-![](figures/deux-plans.svg){width=240 fig-alt="Deux plans sécants P et P', avec leurs vecteurs normaux n et n' ; leur intersection est une droite en pointillés."}
-:::
-
-**Méthode**
-
-$\mathcal{P}$ de vecteur normal $\vec n$, $\mathcal{P}'$ de vecteur normal $\vec n\,'$.
-
-- **Colinéaires** : il existe un réel $k$ tel que $\vec n=k\,\vec n\,'$. Les plans sont **parallèles**. On teste un point de l'un dans l'équation de l'autre : s'il y est, ils sont confondus ; sinon, strictement parallèles.
-- **Non colinéaires** : il n'existe pas de réel $k$ tel que $\vec n=k\,\vec n\,'$. Les plans sont **sécants** : leur intersection est une droite.
-
 ## Projeté orthogonal et distance
 
-::: {#q17 .boite .boite-question}
-[Question 17]{.boite-titre}
+::: {#q19 .boite .boite-question}
+[Question 19]{.boite-titre}
 
 Déterminer le projeté orthogonal d'un point sur un plan.
 :::
@@ -361,7 +440,7 @@ Déterminer le projeté orthogonal d'un point sur un plan.
 Le projeté orthogonal $H$ de $M$ sur $\mathcal{P}$ est le point d'intersection de $\mathcal{P}$ avec la droite $\Delta$ passant par $M$ et orthogonale à $\mathcal{P}$.
 
 1) Représentation paramétrique de $\Delta$ : point $M$, vecteur directeur $\vec n$ ([question 5](#q5)).
-2) Intersection de $\Delta$ et $\mathcal{P}$ ([question 15](#q15)) : c'est $H$.
+2) Intersection de $\Delta$ et $\mathcal{P}$ ([question 18](#q18)) : c'est $H$.
 
 **Exemple**
 
@@ -383,15 +462,15 @@ $$
 
 Contrôle : $-4+\frac12+\frac52+1=0$ ✓
 
-::: {#q18 .boite .boite-question}
-[Question 18]{.boite-titre}
+::: {#q20 .boite .boite-question}
+[Question 20]{.boite-titre}
 
 Calculer la distance d'un point à un plan.
 :::
 
 **Méthode**
 
-La distance de $M$ au plan $\mathcal{P}$ est la distance $MH$, où $H$ est le projeté orthogonal de $M$ sur $\mathcal{P}$ ([question 17](#q17)). C'est la plus petite distance entre $M$ et un point de $\mathcal{P}$.
+La distance de $M$ au plan $\mathcal{P}$ est la distance $MH$, où $H$ est le projeté orthogonal de $M$ sur $\mathcal{P}$ ([question 19](#q19)). C'est la plus petite distance entre $M$ et un point de $\mathcal{P}$.
 
 **Exemple**
 
