@@ -1,0 +1,35 @@
+\documentclass[dvisvgm,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\definecolor{bleu}{RGB}{30,70,140}
+\definecolor{rouge}{RGB}{170,40,40}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  width=11.5cm, height=11.5cm,
+  axis lines=middle, axis equal image,
+  xmin=-3.5, xmax=5.5, ymin=-3.5, ymax=5.5,
+  xtick={-3,-2,...,5}, ytick={-3,-2,...,5},
+  grid=major, grid style={gray!20},
+  xlabel={$x$}, ylabel={$y$},
+  tick label style={font=\small},
+  legend style={at={(0.03,0.97)}, anchor=north west, font=\small, fill=white},
+  every axis plot/.append style={very thick}
+]
+\addplot[bleu, domain=-3.5:1.7, samples=200] {exp(x)};
+\addlegendentry{$y = e^x$}
+\addplot[gray, dashed, thick, domain=-3.5:5.5] {x};
+\addlegendentry{$y = x$}
+\addplot[rouge, domain=0.03:5.5, samples=300] {ln(x)};
+\addlegendentry{$y = \ln(x)$}
+\addplot[only marks, mark=*, mark size=2pt, black] coordinates {(0,1) (1,0) (1,2.718) (2.718,1)};
+\node[font=\small, anchor=east] at (axis cs:-0.1,1.25) {$(0\,;1)$};
+\node[font=\small, anchor=north west] at (axis cs:1.05,-0.05) {$(1\,;0)$};
+\node[font=\small, anchor=west] at (axis cs:1.1,2.6) {$(1\,;e)$};
+\node[font=\small, anchor=north west] at (axis cs:2.75,0.95) {$(e\,;1)$};
+\end{axis}
+\end{tikzpicture}
+\end{document}

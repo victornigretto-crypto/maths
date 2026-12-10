@@ -1,0 +1,183 @@
+---
+title: "La fonction logarithme népérien"
+subtitle: "Cours de Terminale"
+description: "Définition comme réciproque de l'exponentielle, propriétés algébriques, limites, dérivées, variations et concavité"
+order: 4
+---
+
+[Télécharger le cours en PDF](logarithme.pdf){.btn .btn-outline-primary .btn-sm}
+
+## Partie 1 – Définition
+
+::: {.boite .boite-def}
+[Définition]{.boite-titre}
+
+La fonction logarithme népérien, notée $\ln$, est la **fonction réciproque** de la fonction exponentielle :
+
+$$
+\ln\big(\exp(x)\big)=x\quad\text{pour tout réel }x\qquad\qquad\exp\big(\ln(x)\big)=x\quad\text{pour tout réel }x>0
+$$
+:::
+
+Autrement dit, $\ln$ « défait » ce que fait $\exp$, et inversement.
+
+On en déduit les deux valeurs à connaître. Comme $\exp(0)=1$ et $\exp(1)=e$ :
+
+$$
+\ln(1)=0\qquad\qquad\ln(e)=1
+$$
+
+### Courbes représentatives
+
+Les courbes de $\exp$ et de $\ln$ sont **symétriques par rapport à la droite d'équation $y=x$**.
+
+::: {.figure-cours}
+![](figures/ln-exp.svg){width=440 fig-alt="Courbes de y = e^x (en bleu) et de y = ln(x) (en rouge), symétriques par rapport à la droite y = x (en pointillés). Points marqués : (0 ; 1) et (1 ; e) sur l'exponentielle, (1 ; 0) et (e ; 1) sur le logarithme."}
+:::
+
+### Ensemble de définition
+
+La fonction exponentielle est strictement positive : elle ne prend que des valeurs dans $]0\,;+\infty[$.
+
+Donc $\ln$ n'est définie que pour des valeurs de $x$ **strictement positives** :
+
+$$
+\ln :\;]0\,;+\infty[\;\longrightarrow\;\mathbb{R}
+$$
+
+::: {.boite .boite-rem}
+[Remarque]{.boite-titre}
+
+$\ln(0)$ et $\ln(-2)$ n'existent pas : aucun réel $y$ ne vérifie $e^y=0$ ou $e^y=-2$.
+:::
+
+### Limites
+
+::: {.boite .boite-prop}
+[Proposition 1 – Limites]{.boite-titre}
+
+$$
+\lim_{x\to0^+}\ln(x)=-\infty\qquad\qquad\lim_{x\to+\infty}\ln(x)=+\infty
+$$
+:::
+
+On le voit sur le graphique : la courbe de $\ln$ plonge vers $-\infty$ près de l'axe des ordonnées (symétrique de $\lim_{x\to-\infty}e^x=0$), et monte vers $+\infty$, mais très lentement.
+
+## Partie 2 – Propriétés de $\ln$
+
+::: {.boite .boite-prop}
+[Proposition 2 – Propriétés algébriques]{.boite-titre}
+
+Pour tous réels $a>0$ et $b>0$, et tout réel $n$ :
+
+$$
+\ln(ab)=\ln(a)+\ln(b)\qquad\qquad\ln\!\left(\frac ab\right)=\ln(a)-\ln(b)\qquad\qquad\ln(a^n)=n\ln(a)
+$$
+:::
+
+Autrement dit, $\ln$ « décolle » les produits : un produit passé au $\ln$ devient une somme. Pour tous réels $x_1,x_2,\dots,x_n>0$ :
+
+$$
+\ln(x_1\,x_2\cdots x_n)=\ln(x_1)+\ln(x_2)+\cdots+\ln(x_n)=\sum_{i=1}^{n}\ln(x_i)
+$$
+
+::: {.demo}
+*Pourquoi ?* On écrit $a=e^{\ln(a)}$ et $b=e^{\ln(b)}$, puis on applique les règles des puissances :
+
+$$
+\begin{aligned}
+ab&=e^{\ln(a)}\,e^{\ln(b)}\\
+&=e^{\ln(a)+\ln(b)}&&\text{car }e^xe^y=e^{x+y}
+\end{aligned}
+$$
+
+On applique $\ln$ des deux côtés : $\ln(ab)=\ln(a)+\ln(b)$.
+:::
+
+### Conséquences
+
+::: {.boite .boite-prop}
+[Proposition 3]{.boite-titre}
+
+Pour tout réel $a>0$ :
+
+$$
+\ln\!\left(\frac1a\right)=-\ln(a)\qquad\qquad\ln\!\left(\sqrt a\right)=\frac12\ln(a)
+$$
+:::
+
+::: {.demo}
+*Pourquoi ?*
+
+$$
+\begin{aligned}
+\ln\!\left(\frac1a\right)&=\ln(1)-\ln(a)&&\text{quotient}\\
+&=-\ln(a)&&\text{car }\ln(1)=0
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\ln\!\left(\sqrt a\right)&=\ln\!\left(a^{\frac12}\right)\\
+&=\frac12\ln(a)&&\text{puissance}
+\end{aligned}
+$$
+:::
+
+## Partie 3 – Dérivées
+
+::: {.boite .boite-prop}
+[Proposition 4 – Dérivées]{.boite-titre}
+
+La fonction $\ln$ est dérivable sur $]0\,;+\infty[$ et :
+
+$$
+\ln'(x)=\frac1x
+$$
+
+Si $u$ est une fonction dérivable et strictement positive :
+
+$$
+\big(\ln(u)\big)'=\frac{u'}{u}
+$$
+:::
+
+**Exemple.** Avec $u(x)=x^2+1$, qui est strictement positive, et $u'(x)=2x$ :
+
+$$
+\big(\ln(x^2+1)\big)'=\frac{2x}{x^2+1}
+$$
+
+### Conséquences : variations et convexité
+
+Pour $x>0$, on a $\ln'(x)=\dfrac1x>0$. Donc :
+
+$$
+\ln\text{ est strictement croissante sur }]0\,;+\infty[
+$$
+
+On dérive une deuxième fois :
+
+$$
+\ln''(x)=-\frac1{x^2}
+$$
+
+Pour tout $x>0$, $\ln''(x)<0$. Donc :
+
+$$
+\ln\text{ est concave sur }]0\,;+\infty[
+$$
+
+::: {.boite .boite-rem}
+[Remarque]{.boite-titre}
+
+Concave signifie que la courbe de $\ln$ est **en dessous de ses tangentes**. Par exemple, la tangente en $1$ a pour équation $y=x-1$, donc pour tout $x>0$ :
+
+$$
+\ln(x)\leqslant x-1
+$$
+:::
+
+::: {.text-center}
+Pour s'entraîner : la [fiche d'exercices sur le logarithme](../../exercices/index.qmd).
+:::

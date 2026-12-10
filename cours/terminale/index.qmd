@@ -8,6 +8,7 @@ toc: false
 |:--|:--|:--|
 | Dérivation | [Complément sur la dérivation](complement-derivation.qmd) | [Complément sur la dérivation](fiche-complement-derivation.qmd) |
 | Fonction exponentielle | [La fonction exponentielle](exponentielle.qmd) | — |
+| Logarithme | [La fonction logarithme népérien](logarithme.qmd) | — |
 | Géométrie dans l'espace | — | [Géométrie dans l'espace](geometrie-espace.qmd) |
 :::
 
